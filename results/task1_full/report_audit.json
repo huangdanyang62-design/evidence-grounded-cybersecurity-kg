@@ -1,0 +1,52 @@
+{
+  "report_tokens_checked": [
+    "1781",
+    "295",
+    "741",
+    "202",
+    "3019",
+    "4260",
+    "33753",
+    "1738",
+    "175",
+    "104",
+    "101",
+    "361",
+    "31 passing tests"
+  ],
+  "pdf_pages": 8,
+  "tex_sha256": "fbac26c0b218a66f213907087ab1f7b30db75496d609d264d2b892bf4f24dc7b",
+  "pdf_sha256": "4916ee09366d15903f19a60f3399097c563171ce84c3384f2b11ab031f55cd83",
+  "screenshot_inputs": [
+    {
+      "source": "en_dashboard.png",
+      "sha256": "d9a3dced7ef5939b889d7750dd77142915fe37c4ccd2d393acf18bd3208f3b64",
+      "grayscale": "en_dashboard_grayscale.png"
+    },
+    {
+      "source": "zh_graph.png",
+      "sha256": "fc74b4667742280e703644bca562fc26bba53a09185b54fd7c0fe1099052a8b8",
+      "grayscale": "zh_graph_grayscale.png"
+    },
+    {
+      "source": "ru_Q1.png",
+      "sha256": "5dc92068984b0856edf5fbc3b5587371096f7f7b1d91185ff2027e2e693cbe6c",
+      "grayscale": "ru_Q1_grayscale.png"
+    },
+    {
+      "source": "cwe502_before.png",
+      "sha256": "156a3219572d81728af53ee83f85c00305f50606001c756bb85dcb5e19ca33bb",
+      "grayscale": "cwe502_before_grayscale.png"
+    },
+    {
+      "source": "cwe502_dragging.png",
+      "sha256": "758fe56180af87ff962c7fcf9be736b02adcdeec5d07a65589c071b4558460fb",
+      "grayscale": "cwe502_dragging_grayscale.png"
+    },
+    {
+      "source": "cwe502_settled.png",
+      "sha256": "758fe56180af87ff962c7fcf9be736b02adcdeec5d07a65589c071b4558460fb",
+      "grayscale": "cwe502_settled_grayscale.png"
+    }
+  ]
+}

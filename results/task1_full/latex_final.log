@@ -1,0 +1,18 @@
+note: "version 2" Tectonic command-line interface activated
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: Task1_Report_Huang_Danyang.tex:37: Underfull \hbox (badness 3690) in paragraph at lines 36--37
+warning: Task1_Report_Huang_Danyang.tex:41: Underfull \hbox (badness 1009) in paragraph at lines 40--41
+warning: Task1_Report_Huang_Danyang.tex:43: Overfull \hbox (4.46242pt too wide) in paragraph at lines 42--43
+warning: Task1_Report_Huang_Danyang.tex:92: Underfull \hbox (badness 10000) in paragraph at lines 83--92
+note: Rerunning TeX because "Task1_Report_Huang_Danyang.aux" changed ...
+warning: Task1_Report_Huang_Danyang.tex:37: Underfull \hbox (badness 3690) in paragraph at lines 36--37
+warning: Task1_Report_Huang_Danyang.tex:41: Underfull \hbox (badness 1009) in paragraph at lines 40--41
+warning: Task1_Report_Huang_Danyang.tex:43: Overfull \hbox (4.46242pt too wide) in paragraph at lines 42--43
+warning: Task1_Report_Huang_Danyang.tex:92: Underfull \hbox (badness 10000) in paragraph at lines 83--92
+note: Running xdvipdfmx ...
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Writing `../tmp/tex\Task1_Report_Huang_Danyang.log` (14.41015625 KiB)
+note: Writing `../tmp/tex\Task1_Report_Huang_Danyang.pdf` (440.775390625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

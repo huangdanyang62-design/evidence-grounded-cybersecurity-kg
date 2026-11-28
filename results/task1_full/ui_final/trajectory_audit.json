@@ -1,0 +1,436 @@
+{
+  "scale": 0.3482232053660625,
+  "first_hop_count": 71,
+  "during_mean_graph_units": 401.7375073352023,
+  "during_mean_screen_px": 139.89432252003618,
+  "max_observed_overshoot_px": 3.831696539038102,
+  "mean_observed_path_px": 146.75069382672942,
+  "per_node": [
+    {
+      "node": "CVE-2015-4852",
+      "final": 404.01113846031524,
+      "observed_path": 423.66593628860767,
+      "radial_overshoot": 9.00823154549937
+    },
+    {
+      "node": "CVE-2017-12149",
+      "final": 401.0,
+      "observed_path": 421.0,
+      "radial_overshoot": 10.0
+    },
+    {
+      "node": "CVE-2017-3066",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2017-9805",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2018-0824",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2018-1000861",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2018-15133",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2018-2628",
+      "final": 400.0112498418013,
+      "observed_path": 423.605551275464,
+      "radial_overshoot": 8.999752455202895
+    },
+    {
+      "node": "CVE-2018-4939",
+      "final": 401.0,
+      "observed_path": 419.48430397522367,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2019-0344",
+      "final": 401.0,
+      "observed_path": 421.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2019-10068",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2019-15271",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2019-18935",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2019-6340",
+      "final": 402.07959411041986,
+      "observed_path": 420.31470977616806,
+      "radial_overshoot": 8.998257397053123
+    },
+    {
+      "node": "CVE-2019-9874",
+      "final": 398.0012562794243,
+      "observed_path": 424.18728937525043,
+      "radial_overshoot": 9.999969208931304
+    },
+    {
+      "node": "CVE-2019-9875",
+      "final": 405.0,
+      "observed_path": 423.33237433753686,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2020-0618",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2020-10189",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2020-17144",
+      "final": 401.03117085832616,
+      "observed_path": 424.5240313119007,
+      "radial_overshoot": 8.999315813091982
+    },
+    {
+      "node": "CVE-2020-2555",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2020-5741",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2020-7961",
+      "final": 401.01122178811903,
+      "observed_path": 417.27040551506286,
+      "radial_overshoot": 7.9997805088851806
+    },
+    {
+      "node": "CVE-2021-23758",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-26857",
+      "final": 402.01990000496244,
+      "observed_path": 425.116460140118,
+      "radial_overshoot": 10.010438683828795
+    },
+    {
+      "node": "CVE-2021-27852",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-31010",
+      "final": 404.00495046471895,
+      "observed_path": 424.74902047078695,
+      "radial_overshoot": 10.005918957812014
+    },
+    {
+      "node": "CVE-2021-35464",
+      "final": 402.0,
+      "observed_path": 421.27073632032966,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-35587",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-39144",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-42237",
+      "final": 400.0012499980469,
+      "observed_path": 422.4142135623731,
+      "radial_overshoot": 9.999969512334587
+    },
+    {
+      "node": "CVE-2021-42321",
+      "final": 402.0,
+      "observed_path": 420.0250117150821,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2021-44228",
+      "final": 403.00124069287926,
+      "observed_path": 419.01086828130934,
+      "radial_overshoot": 7.999975850332419
+    },
+    {
+      "node": "CVE-2022-21445",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2022-31199",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2022-35405",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2022-41082",
+      "final": 406.0012315252258,
+      "observed_path": 429.21847431311454,
+      "radial_overshoot": 11.003564610262288
+    },
+    {
+      "node": "CVE-2022-47986",
+      "final": 402.0049750935926,
+      "observed_path": 424.0248462609383,
+      "radial_overshoot": 9.999879246741614
+    },
+    {
+      "node": "CVE-2023-0669",
+      "final": 394.03172461110285,
+      "observed_path": 412.62416110965216,
+      "radial_overshoot": 9.029064848750238
+    },
+    {
+      "node": "CVE-2023-21529",
+      "final": 400.0,
+      "observed_path": 428.35236671320575,
+      "radial_overshoot": 8.001225488355601
+    },
+    {
+      "node": "CVE-2023-26359",
+      "final": 403.00124069287926,
+      "observed_path": 421.48139362701664,
+      "radial_overshoot": 8.999972897566352
+    },
+    {
+      "node": "CVE-2023-29300",
+      "final": 402.0012437791704,
+      "observed_path": 420.4745490742422,
+      "radial_overshoot": 8.998756220829591
+    },
+    {
+      "node": "CVE-2023-38203",
+      "final": 401.0,
+      "observed_path": 421.0737421840418,
+      "radial_overshoot": 10.0
+    },
+    {
+      "node": "CVE-2023-40044",
+      "final": 402.0,
+      "observed_path": 420.0671330870292,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2023-43208",
+      "final": 403.00124069287926,
+      "observed_path": 421.44583190397987,
+      "radial_overshoot": 8.999972897566352
+    },
+    {
+      "node": "CVE-2023-46604",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2024-20953",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2024-28986",
+      "final": 403.0,
+      "observed_path": 423.0,
+      "radial_overshoot": 10.0
+    },
+    {
+      "node": "CVE-2024-38094",
+      "final": 401.0199496284443,
+      "observed_path": 425.29474363957434,
+      "radial_overshoot": 8.999562102400034
+    },
+    {
+      "node": "CVE-2024-40711",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2024-8069",
+      "final": 402.0012437791704,
+      "observed_path": 421.0424116055669,
+      "radial_overshoot": 8.999972764041274
+    },
+    {
+      "node": "CVE-2025-0994",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2025-10035",
+      "final": 400.0,
+      "observed_path": 416.0,
+      "radial_overshoot": 8.0
+    },
+    {
+      "node": "CVE-2025-23006",
+      "final": 402.0,
+      "observed_path": 420.1783658859492,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2025-24016",
+      "final": 401.00124688085447,
+      "observed_path": 421.4745005435102,
+      "radial_overshoot": 8.998753119145533
+    },
+    {
+      "node": "CVE-2025-24813",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2025-26399",
+      "final": 401.03117085832616,
+      "observed_path": 425.1593550254619,
+      "radial_overshoot": 8.988340872518165
+    },
+    {
+      "node": "CVE-2025-40551",
+      "final": 401.03117085832616,
+      "observed_path": 423.165625535186,
+      "radial_overshoot": 7.999390347068356
+    },
+    {
+      "node": "CVE-2025-42999",
+      "final": 401.00124688085447,
+      "observed_path": 423.4142135623731,
+      "radial_overshoot": 9.999969662357216
+    },
+    {
+      "node": "CVE-2025-49113",
+      "final": 401.0199496284443,
+      "observed_path": 421.3859695491143,
+      "radial_overshoot": 9.990999130831483
+    },
+    {
+      "node": "CVE-2025-5086",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2025-53690",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2025-53770",
+      "final": 397.0050377514119,
+      "observed_path": 425.45922998015584,
+      "radial_overshoot": 8.99988832707794
+    },
+    {
+      "node": "CVE-2025-59287",
+      "final": 402.0012437791704,
+      "observed_path": 421.0,
+      "radial_overshoot": 8.999972764041274
+    },
+    {
+      "node": "CVE-2026-12569",
+      "final": 402.0049750935926,
+      "observed_path": 424.0485746563849,
+      "radial_overshoot": 7.999902926169511
+    },
+    {
+      "node": "CVE-2026-20131",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2026-20963",
+      "final": 406.0012315252258,
+      "observed_path": 426.2254146223597,
+      "radial_overshoot": 10.00357613930106
+    },
+    {
+      "node": "CVE-2026-45247",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2026-45659",
+      "final": 402.0,
+      "observed_path": 420.0,
+      "radial_overshoot": 9.0
+    },
+    {
+      "node": "CVE-2026-50522",
+      "final": 405.0049382414985,
+      "observed_path": 423.93503095442355,
+      "radial_overshoot": 8.999892648190496
+    },
+    {
+      "node": "CVE-2026-58644",
+      "final": 400.019999500025,
+      "observed_path": 426.5708263015477,
+      "radial_overshoot": 9.999512230819334
+    },
+    {
+      "node": "CVE-2026-63077",
+      "final": 401.00498750015566,
+      "observed_path": 424.2360679774998,
+      "radial_overshoot": 9.999878651085908
+    }
+  ]
+}

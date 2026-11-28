@@ -1,0 +1,99 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,graphicx,hyperref}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{3em}
+\title{Evidence-Grounded Cybersecurity Vulnerability Knowledge Graph\\Task 1: Build the Initial Knowledge Graph}
+\author{Huang Danyang}
+\date{17 November 2026}
+\begin{document}\maketitle
+
+\section*{Abstract}
+This study constructs a reproducible evidence-grounded property graph from the complete CISA Known Exploited Vulnerabilities (KEV) catalog, version 2026.11.13. All 1,781 input records were accepted. The graph contains 3,019 nodes and 4,260 directed relations. Three planned questions are executed against structured source fields. The author reported ten matching human source checks on 17 November 2026, recorded separately from automated validation.
+
+\section*{1. Background and objectives}
+The graph supports accountable exploration of exploited vulnerabilities through vendor, product, CVE and CWE paths. Its contribution is explicit answer traceability, not a claim that graph processing is faster than relational SQL. KEV coverage does not represent all disclosed vulnerabilities, installed exposure or a patch-priority ranking. Task 1 uses structured records only. Descriptions are retained unchanged for the later Task 2 extension.
+
+\section*{2. Data and reproducibility}
+The primary source is the CISA-maintained cisagov/kev-data repository [1,2]. JSON, CSV and JSON Schema were frozen as original bytes. The manifest records retrieval time 2026-11-16T21:59:26.051555+00:00, publisher release 2026-11-13T20:24:18.3008Z, and version 2026.11.13. JSON count, CSV count and CVE uniqueness were checked. A field-by-field CSV/JSON comparison also passes. The develop URLs are mutable; no Git commit was pinned. The retained bytes and their SHA-256 hashes define the exact experimental input.
+
+\section*{3. Schema and technical design}
+Vendor --LISTS--> Product --AFFECTED\_BY--> Vulnerability --HAS\_CWE--> Weakness. These reusable entities enable domain joins; dates, action guidance and ransomware status are properties. CVE/CWE strings are canonical keys. Vendor keys hash whitespace-normalized, casefolded source labels; product keys include the vendor ID. Original values remain available in the ledger. Multiple Products remains an ambiguous group and is not expanded into invented models or versions. Impact and REPORTS\_IMPACT are reserved for Task 2.
+
+\section*{4. Construction and provenance}
+The importer validates required labels and dates, CVE/CWE formats and structured status values. Identical duplicate records are deduplicated; all members of a conflicting CVE group are quarantined. Invalid rows are logged with reasons. Missing CWE produces no weakness edge; missing status remains distinct from Known and Unknown. Every emitted edge and entity assertion carries evidence IDs. Every source field is retained as a CVE property with field-level evidence. Ledger entries include original CVE, JSON pointer, exact field values, source URL, snapshot hash, asserted subject/predicate/object and transformation. Graph metadata and stable identifiers are deterministic implementation values.
+
+\section*{5. Measured graph and quality}
+Entity counts: \{'Product': 741, 'Vendor': 295, 'Vulnerability': 1781, 'Weakness': 202\}. Relationship counts: \{'AFFECTED\_BY': 1781, 'HAS\_CWE': 1738, 'LISTS': 741\}. Missing CWE: 175; ambiguous product groups: 20; weakly connected components: 16. Duplicate and rejected source rows: 0 and 0. Validation checks 3019 nodes, 4260 edges and 33753 evidence records with no errors. Two independent rebuilds produce the same canonical graph SHA-256; see reimport\_check.json.
+
+\section*{6. Executable research questions}
+Q1 traverses Vendor to Product to CVE to CWE for a selected vendor. Cisco returns 104 rows, including partial paths for CVEs lacking CWE. Q2 groups complete paths at each shared CWE and requires at least two distinct vendor IDs; 101 categories satisfy this condition. Grouped paths preserve the cross-vendor traversal without expanding every pair combinatorially. Q3 filters the exact Known ransomware value and returns 361 distinct CVEs with vendor, product, dateAdded and dueDate. Unknown does not mean No. dueDate is a required-action deadline, not an attack date. CSV and JSON query results are retained in results/task1\_full.
+
+\section*{6.1. Five original-source examples}
+CVE-2026-20320: Cisco / BroadWorks; CWE=['CWE-611']; ransomware=Unknown; dueDate=2026-11-24; /vulnerabilities/4.
+
+CVE-2026-123039: Check Point / Multiple Products; CWE=['CWE-732', 'CWE-862']; ransomware=Unknown; dueDate=2026-11-16; /vulnerabilities/1.
+
+CVE-2022-27926: Synacor / Zimbra Collaboration Suite (ZCS); CWE=['CWE-79', 'CWE-138']; ransomware=Unknown; dueDate=2023-04-24; /vulnerabilities/877.
+
+CVE-2022-39197: Fortra / Cobalt Strike; CWE=['CWE-20', 'CWE-79']; ransomware=Unknown; dueDate=2023-04-20; /vulnerabilities/881.
+
+CVE-2022-41082: Microsoft / Exchange Server; CWE=['CWE-502']; ransomware=Known; dueDate=2022-10-21; /vulnerabilities/946.
+
+\section*{7. Testing and review}
+The final recorded pytest run contains 31 passing tests, including parameterized malformed-field cases. Tests cover scoped IDs, normalization, graph types, multiple CWE values, group labels, identical and conflicting duplicates, repeated imports, null semantics, evidence, illegal relations, Q1-Q3, GraphML/JSON reload and complete CSV/JSON equality. Tests use controlled fixtures except the explicit frozen-source integration comparison; none downloads data. Ten human source-check candidates cover multi-CWE, group labels, missing CWE, Known and Unknown. Huang Danyang reported that all ten matched the frozen JSON and Streamlit Source Evidence on 17 November 2026. The submitted reviewer entries were checked against the frozen JSON; the manual inspection was author-reported.
+
+\section*{8. Interactive demonstration}
+The upgraded Python Streamlit interface provides Dashboard, Graph Explorer, Q1-Q3 queries, Source Evidence and Data Quality views in Simplified Chinese, English and Russian, using a centralized translation dictionary. Official source values remain unchanged. Session-persistent widget keys preserve filters and selections. The initial force-directed layout is computed with NetworkX and rendered stationary; dragging engages damped springs for nearby nodes, with a weaker response at two hops. Fixed nodes are excluded and motion settles after release. The graph supports dragging, zooming, pinning, pause/resume, node evidence and highlighted query paths. Browser session storage preserves subgraph interaction state. Neighborhood display defaults to 45 nodes and is bounded to 150 nodes; above 100 nodes it starts static; complete query tables remain exportable. Search, node details, selected query paths, original records, source links and evidence-ID lookup support classroom inspection. A 200-pixel browser drag in the 100-node CWE-502 subgraph produced mean first-hop and second-hop displacements of approximately 140 and 54 screen pixels during dragging. The sampled mean cumulative first-hop path was approximately 147 pixels and maximum sampled radial overshoot was 3.8 pixels. The browser recorded ten during-drag samples and verified a fixed node remained stationary in a separate drag test. See the trajectory audit for measurement limits.
+
+\section*{9. Limitations and Task 2}
+Normalization represents publisher labels rather than verified corporate identities. Catalog coverage is selective and product group labels remain ambiguous. Shared CWE implies a common category, not identical flaws or direct product links. Public GitHub publication remains outstanding. Task 2 will extract supported Impact relations from original descriptions, link them to existing CVEs and compare a baseline with one justified change using a held-out human reference sample. No text-derived relation is asserted in Task 1. OpenAI Codex assisted coding and document preparation; graph facts derive exclusively from CISA records. The exact assistant model identifier was not exposed.
+
+\section*{10. Reproduction and references}
+Run python src/kevkg.py build; python src/kevkg.py query --vendor Cisco; python -m pytest -q; python scripts/audit\_run.py; python -m streamlit run src/app.py. [1] CISA KEV catalog: \url{https://www.cisa.gov/known-exploited-vulnerabilities-catalog} . [2] Official data repository: \url{https://github.com/cisagov/kev-data} . [3] CWE terminology: \url{https://cwe.mitre.org/} . Primary-data access date: 16 November 2026 UTC. This report uses the measured frozen snapshot, not the archived 12-row prototype.
+\section*{Measured counts}
+\begin{tabular}{lr}
+Entity or relation & Count\\
+\hline
+Product & 741\\
+Vendor & 295\\
+Vulnerability & 1781\\
+Weakness & 202\\
+AFFECTED\_BY & 1781\\
+HAS\_CWE & 1738\\
+LISTS & 741\\
+\end{tabular}
+\section*{Human source checks}
+\begin{tabular}{ll}
+CVE & Status\\
+\hline
+CVE-2026-123039 & Pass\\
+CVE-2026-111560 & Pass\\
+CVE-2026-53362 & Pass\\
+CVE-2026-59310 & Pass\\
+CVE-2026-114713 & Pass\\
+CVE-2026-124194 & Pass\\
+CVE-2026-111793 & Pass\\
+CVE-2026-20320 & Pass\\
+CVE-2026-116606 & Pass\\
+CVE-2026-125350 & Pass\\
+\end{tabular}
+\section*{Frozen-source SHA-256}
+known\_exploited\_vulnerabilities.json\\
+\texttt{4028ec035856331a717d3305e87e45be}\\
+\texttt{37d400fc500da34a5464f05fc2773764}\\
+known\_exploited\_vulnerabilities.csv\\
+\texttt{40f340245850fcf44a603e4dcfa247e7}\\
+\texttt{de0f85120b9199d6ba9da21c9ae0b28a}\\
+known\_exploited\_vulnerabilities\_schema.json\\
+\texttt{0d5865c98694c5bfba2c78a26caf814f}\\
+\texttt{406b3fce8bfb81bef79e99c7f288b0e7}\\
+\clearpage\section*{Appendix: actual interface captures}
+\IfFileExists{../results/task1_full/ui_final/en_dashboard_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/en_dashboard_grayscale.png}\caption{English dashboard}\end{figure}}{}
+\IfFileExists{../results/task1_full/ui_final/zh_graph_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/zh_graph_grayscale.png}\caption{Chinese graph explorer}\end{figure}}{}
+\IfFileExists{../results/task1_full/ui_final/ru_Q1_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/ru_Q1_grayscale.png}\caption{Russian Q1 result}\end{figure}}{}
+\IfFileExists{../results/task1_full/ui_final/cwe502_before_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/cwe502_before_grayscale.png}\caption{CWE-502 before the drag}\end{figure}}{}
+\IfFileExists{../results/task1_full/ui_final/cwe502_dragging_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/cwe502_dragging_grayscale.png}\caption{CWE-502 immediately after mouse release}\end{figure}}{}
+\IfFileExists{../results/task1_full/ui_final/cwe502_settled_grayscale.png}{\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{../results/task1_full/ui_final/cwe502_settled_grayscale.png}\caption{CWE-502 after settling}\end{figure}}{}
+\end{document}

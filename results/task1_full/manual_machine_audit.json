@@ -1,0 +1,230 @@
+[
+  {
+    "cve": "CVE-2026-123039",
+    "pointer": "/vulnerabilities/1",
+    "expected": {
+      "cwes": [
+        "CWE-732",
+        "CWE-862"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Multiple Products",
+      "vendorProject": "Check Point"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-732",
+        "CWE-862"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Multiple Products",
+      "vendorProject": "Check Point"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-111560",
+    "pointer": "/vulnerabilities/5",
+    "expected": {
+      "cwes": [
+        "CWE-78"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Multiple Products",
+      "vendorProject": "Barracuda Networks"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-78"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Multiple Products",
+      "vendorProject": "Barracuda Networks"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-53362",
+    "pointer": "/vulnerabilities/97",
+    "expected": {
+      "cwes": [],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Kernel",
+      "vendorProject": "Linux"
+    },
+    "observed": {
+      "cwes": [],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "Kernel",
+      "vendorProject": "Linux"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-59310",
+    "pointer": "/vulnerabilities/112",
+    "expected": {
+      "cwes": [
+        "CWE-22"
+      ],
+      "knownRansomwareCampaignUse": "Known",
+      "product": "VMware vCenter",
+      "vendorProject": "Broadcom"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-22"
+      ],
+      "knownRansomwareCampaignUse": "Known",
+      "product": "VMware vCenter",
+      "vendorProject": "Broadcom"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-114713",
+    "pointer": "/vulnerabilities/0",
+    "expected": {
+      "cwes": [
+        "CWE-140"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "UnrealIRCd",
+      "vendorProject": "UnrealIRCd"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-140"
+      ],
+      "knownRansomwareCampaignUse": "Unknown",
+      "product": "UnrealIRCd",
+      "vendorProject": "UnrealIRCd"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-124194",
+    "pointer": "/vulnerabilities/2",
+    "expected": {
+      "cwes": [
+        "CWE-356"
+      ],
+      "product": "Office",
+      "vendorProject": "Microsoft"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-356"
+      ],
+      "product": "Office",
+      "vendorProject": "Microsoft"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-111793",
+    "pointer": "/vulnerabilities/3",
+    "expected": {
+      "cwes": [
+        "CWE-669"
+      ],
+      "product": "Webtop Media Transcoder",
+      "vendorProject": "Openwave Messaging Limited"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-669"
+      ],
+      "product": "Webtop Media Transcoder",
+      "vendorProject": "Openwave Messaging Limited"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-20320",
+    "pointer": "/vulnerabilities/4",
+    "expected": {
+      "cwes": [
+        "CWE-611"
+      ],
+      "product": "BroadWorks",
+      "vendorProject": "Cisco"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-611"
+      ],
+      "product": "BroadWorks",
+      "vendorProject": "Cisco"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-116606",
+    "pointer": "/vulnerabilities/6",
+    "expected": {
+      "cwes": [
+        "CWE-288"
+      ],
+      "product": "Barracuda Email Security Gateway (ESG)",
+      "vendorProject": "Barracuda Networks"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-288"
+      ],
+      "product": "Barracuda Email Security Gateway (ESG)",
+      "vendorProject": "Barracuda Networks"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  },
+  {
+    "cve": "CVE-2026-125350",
+    "pointer": "/vulnerabilities/7",
+    "expected": {
+      "cwes": [
+        "CWE-416"
+      ],
+      "product": "Chromium",
+      "vendorProject": "Google"
+    },
+    "observed": {
+      "cwes": [
+        "CWE-416"
+      ],
+      "product": "Chromium",
+      "vendorProject": "Google"
+    },
+    "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "machine": "Pass",
+    "human": "Pending"
+  }
+]

@@ -1,0 +1,21 @@
+[global]
+developmentMode = false
+[browser]
+gatherUsageStats = false
+[theme]
+base = "light"
+primaryColor = "#42688d"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f5f8"
+textColor = "#24364b"
+borderColor = "#dde5ed"
+font = "sans-serif"
+baseRadius = "10px"
+buttonRadius = "8px"
+headingFontSizes = ["32px", "25px", "20px", "18px", "16px", "14px"]
+metricValueFontSize = "2rem"
+paddingTop = "1.4rem"
+chartCategoricalColors = ["#6689ad", "#69a196", "#bd8c7d", "#9c91b5"]
+[theme.sidebar]
+backgroundColor = "#f2f5f8"
+secondaryBackgroundColor = "#e6edf3"

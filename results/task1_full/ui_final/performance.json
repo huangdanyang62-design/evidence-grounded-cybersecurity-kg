@@ -1,0 +1,17 @@
+[
+  {
+    "nodes": 20,
+    "edges": 19,
+    "python_seconds": 0.7667695999998614
+  },
+  {
+    "nodes": 50,
+    "edges": 49,
+    "python_seconds": 0.4654422999997223
+  },
+  {
+    "nodes": 100,
+    "edges": 99,
+    "python_seconds": 0.5545379999998659
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "checks": [
+    "en page 1",
+    "en page 2",
+    "en Q1",
+    "en Q2",
+    "en Q3",
+    "en page 3",
+    "en page 4",
+    "en page 5",
+    "zh page 1",
+    "zh page 2",
+    "zh Q1",
+    "zh Q2",
+    "zh Q3",
+    "zh page 3",
+    "zh page 4",
+    "zh page 5",
+    "ru page 1",
+    "ru page 2",
+    "ru Q1",
+    "ru Q2",
+    "ru Q3",
+    "ru page 3",
+    "ru page 4",
+    "ru page 5",
+    "actual node click opens properties and evidence",
+    "pin selected node",
+    "pinned node stays fixed during adjacent drag",
+    "unpin selected node",
+    "spring follower displacement 62 graph units; settled",
+    "actual node drag",
+    "language change retains selected node, zoom and dragged position",
+    "resume and pause layout",
+    "reset view",
+    "query path edges highlighted",
+    "1920 and 1366 viewport layouts"
+  ],
+  "timings": [
+    {
+      "lang": "en",
+      "page": 1,
+      "milliseconds": 811
+    },
+    {
+      "lang": "en",
+      "page": 2,
+      "milliseconds": 3453
+    },
+    {
+      "lang": "en",
+      "page": 3,
+      "milliseconds": 5206
+    },
+    {
+      "lang": "en",
+      "page": 4,
+      "milliseconds": 844
+    },
+    {
+      "lang": "en",
+      "page": 5,
+      "milliseconds": 829
+    },
+    {
+      "lang": "zh",
+      "page": 1,
+      "milliseconds": 808
+    },
+    {
+      "lang": "zh",
+      "page": 2,
+      "milliseconds": 884
+    },
+    {
+      "lang": "zh",
+      "page": 3,
+      "milliseconds": 5249
+    },
+    {
+      "lang": "zh",
+      "page": 4,
+      "milliseconds": 850
+    },
+    {
+      "lang": "zh",
+      "page": 5,
+      "milliseconds": 837
+    },
+    {
+      "lang": "ru",
+      "page": 1,
+      "milliseconds": 811
+    },
+    {
+      "lang": "ru",
+      "page": 2,
+      "milliseconds": 2464
+    },
+    {
+      "lang": "ru",
+      "page": 3,
+      "milliseconds": 5144
+    },
+    {
+      "lang": "ru",
+      "page": 4,
+      "milliseconds": 835
+    },
+    {
+      "lang": "ru",
+      "page": 5,
+      "milliseconds": 843
+    }
+  ],
+  "errors": []
+}

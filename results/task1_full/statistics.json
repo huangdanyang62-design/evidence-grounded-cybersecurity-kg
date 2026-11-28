@@ -1,0 +1,36 @@
+{
+  "accepted_records": 1781,
+  "ambiguous_products": 20,
+  "duplicate_records": 0,
+  "entity_counts": {
+    "Product": 741,
+    "Vendor": 295,
+    "Vulnerability": 1781,
+    "Weakness": 202
+  },
+  "missing_cwe_records": 175,
+  "missing_fields": {
+    "cveID": 0,
+    "cwes": 175,
+    "dateAdded": 0,
+    "dueDate": 0,
+    "forensicTriage": 0,
+    "knownRansomwareCampaignUse": 0,
+    "notes": 0,
+    "product": 0,
+    "requiredAction": 0,
+    "shortDescription": 0,
+    "vendorProject": 0,
+    "vulnerabilityName": 0
+  },
+  "official_manifest_matched": true,
+  "raw_records": 1781,
+  "rejected_records": 0,
+  "relationship_counts": {
+    "AFFECTED_BY": 1781,
+    "HAS_CWE": 1738,
+    "LISTS": 741
+  },
+  "source_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+  "weak_components": 16
+}
