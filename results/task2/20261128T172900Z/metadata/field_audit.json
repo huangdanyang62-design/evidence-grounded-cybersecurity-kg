@@ -1,0 +1,9 @@
+{
+  "candidate_evidence_checked": 2872,
+  "evidence_ids_recomputed": true,
+  "passed": true,
+  "qualifier_offsets_checked": true,
+  "query_csv_json_field_equality": true,
+  "source_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+  "task1_query_identity": true
+}

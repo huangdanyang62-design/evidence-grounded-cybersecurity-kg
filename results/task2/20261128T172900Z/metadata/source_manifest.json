@@ -1,0 +1,30 @@
+{
+  "catalogVersion": "2026.11.13",
+  "checks": {
+    "count_consistency": true,
+    "required_fields": true,
+    "schema_title": true,
+    "unique_cve_ids": true
+  },
+  "csv_rows": 1781,
+  "dateReleased": "2026-11-13T20:24:18.3008Z",
+  "files": {
+    "known_exploited_vulnerabilities.csv": {
+      "bytes": 1109607,
+      "sha256": "40f340245850fcf44a603e4dcfa247e7de0f85120b9199d6ba9da21c9ae0b28a",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.csv"
+    },
+    "known_exploited_vulnerabilities.json": {
+      "bytes": 1854379,
+      "sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    },
+    "known_exploited_vulnerabilities_schema.json": {
+      "bytes": 3623,
+      "sha256": "0d5865c98694c5bfba2c78a26caf814f406b3fce8bfb81bef79e99c7f288b0e7",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities_schema.json"
+    }
+  },
+  "json_count": 1781,
+  "retrieved_at_utc": "2026-11-16T21:59:26.051555+00:00"
+}

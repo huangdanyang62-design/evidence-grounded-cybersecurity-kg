@@ -1,0 +1,22 @@
+{
+  "Q1_Q3_exactly_equal": true,
+  "Q4_before": "unanswerable from modeled structured relations",
+  "Q5_before": "unanswerable from modeled structured relations",
+  "after": {
+    "Q1": 104,
+    "Q2": 101,
+    "Q3": 361,
+    "Q4": 1293,
+    "Q5": 83
+  },
+  "before": {
+    "Q1": 104,
+    "Q2": 101,
+    "Q3": 361
+  },
+  "limitations": [
+    "Dictionary coverage and context rules are incomplete.",
+    "Unresolved candidates are excluded from graph answers.",
+    "Rule acceptance is not human confirmation."
+  ]
+}

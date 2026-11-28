@@ -1,0 +1,2 @@
+{'nodes': 3028, 'edges': 5550, 'entity_counts': {'Vendor': 295, 'Product': 741, 'Vulnerability': 1781, 'Weakness': 202, 'Impact': 9}, 'relationship_counts': {'LISTS': 741, 'AFFECTED_BY': 1781, 'HAS_CWE': 1738, 'REPORTS_IMPACT': 1290}, 'text_evidence_count': 1403}
+{'Q1': 104, 'Q2': 101, 'Q3': 361, 'Q4': 1293, 'Q5': 83}

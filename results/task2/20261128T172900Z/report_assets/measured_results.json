@@ -1,0 +1,61 @@
+{
+  "browser_checks": 28,
+  "evaluation": {
+    "human_reference": "Pending",
+    "instructions": "task2/docs/ANNOTATION_GUIDE_CN.md",
+    "metrics": null,
+    "required_files": [
+      "evaluation/reference_completed.json",
+      "evaluation/approval.json"
+    ],
+    "status": "Pending",
+    "teacher_approval": "Pending"
+  },
+  "graph": {
+    "edges": 5550,
+    "entity_counts": {
+      "Impact": 9,
+      "Product": 741,
+      "Vendor": 295,
+      "Vulnerability": 1781,
+      "Weakness": 202
+    },
+    "nodes": 3028,
+    "relationship_counts": {
+      "AFFECTED_BY": 1781,
+      "HAS_CWE": 1738,
+      "LISTS": 741,
+      "REPORTS_IMPACT": 1290
+    },
+    "text_evidence_count": 1403
+  },
+  "queries": {
+    "Q1_Q3_exactly_equal": true,
+    "Q4_before": "unanswerable from modeled structured relations",
+    "Q5_before": "unanswerable from modeled structured relations",
+    "after": {
+      "Q1": 104,
+      "Q2": 101,
+      "Q3": 361,
+      "Q4": 1293,
+      "Q5": 83
+    },
+    "before": {
+      "Q1": 104,
+      "Q2": 101,
+      "Q3": 361
+    },
+    "limitations": [
+      "Dictionary coverage and context rules are incomplete.",
+      "Unresolved candidates are excluded from graph answers.",
+      "Rule acceptance is not human confirmation."
+    ]
+  },
+  "tests": {
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "60",
+    "time": "71.650"
+  }
+}

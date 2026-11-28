@@ -1,0 +1,3 @@
+Final false-positive / false-negative analysis is Pending human reference and teacher approval.
+extraction/matching_examples.json supplies real normalization and unresolved examples for inspection.
+Candidate differences alone do not establish correctness.

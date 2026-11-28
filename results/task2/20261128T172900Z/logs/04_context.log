@@ -1,0 +1,23 @@
+{
+  "method": "context",
+  "version": "dictionary-context-v1",
+  "input_records": 1781,
+  "candidate_mentions": 1436,
+  "accepted": 1403,
+  "rejected": 6,
+  "unresolved": 27,
+  "input_issues": [],
+  "records_without_candidate": 603,
+  "accepted_by_type": {
+    "SPOOFING": 19,
+    "INFORMATION_DISCLOSURE": 58,
+    "COMMAND_EXECUTION": 197,
+    "AUTHENTICATION_BYPASS": 81,
+    "CODE_EXECUTION": 341,
+    "DENIAL_OF_SERVICE": 164,
+    "RCE": 332,
+    "PRIVILEGE_ESCALATION": 194,
+    "FILE_WRITE": 17
+  },
+  "elapsed_seconds": 0.8217853000023752
+}

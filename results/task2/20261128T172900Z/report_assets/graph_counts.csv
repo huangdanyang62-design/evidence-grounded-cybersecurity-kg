@@ -1,0 +1,10 @@
+﻿unit,type,count
+node,Impact,9
+node,Product,741
+node,Vendor,295
+node,Vulnerability,1781
+node,Weakness,202
+relation,AFFECTED_BY,1781
+relation,HAS_CWE,1738
+relation,LISTS,741
+relation,REPORTS_IMPACT,1290

@@ -1,0 +1,23 @@
+{
+  "method": "baseline",
+  "version": "dictionary-v1",
+  "input_records": 1781,
+  "candidate_mentions": 1436,
+  "accepted": 1436,
+  "rejected": 0,
+  "unresolved": 0,
+  "input_issues": [],
+  "records_without_candidate": 603,
+  "accepted_by_type": {
+    "SPOOFING": 19,
+    "INFORMATION_DISCLOSURE": 59,
+    "COMMAND_EXECUTION": 199,
+    "AUTHENTICATION_BYPASS": 83,
+    "CODE_EXECUTION": 344,
+    "DENIAL_OF_SERVICE": 166,
+    "RCE": 348,
+    "PRIVILEGE_ESCALATION": 198,
+    "FILE_WRITE": 20
+  },
+  "elapsed_seconds": 0.7600837999998475
+}

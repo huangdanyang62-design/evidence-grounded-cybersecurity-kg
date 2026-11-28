@@ -1,0 +1,5 @@
+CISA KEV official catalog https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+CISA-maintained data https://github.com/cisagov/kev-data
+Original file URLs and retrieval date are in metadata/source_manifest.json.
+Local frozen JSON, CSV and Schema hashes are in data/raw/snapshot_manifest.json.
+Impact vocabulary is project-defined impact-v1, not an imported ontology.

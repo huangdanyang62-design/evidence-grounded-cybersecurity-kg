@@ -1,0 +1,252 @@
+CYBERSECURITY VULNERABILITY KNOWLEDGE GRAPH PROJECT PROPOSAL
+REPRODUCIBLE RESEARCH PROPOSAL | STRUCTURED DATA + UNSTRUCTURED TEXT
+Evidence-Grounded Cybersecurity
+Vulnerability Knowledge Graph
+Exploited-Vulnerability Exploration, Shared-Weakness Analysis, and Text-Supported Impact Discovery
+Huang Danyang Proposal · 17 November 2026
+Executive proposition.Build one evidence-grounded knowledge graph (KG) from CISA Known Exploited Vulnerabilities
+(KEV) records and their free-text descriptions.Task 1models vendors, products, CVEs and CWE classes with source-linked
+facts; Task 2extracts described impacts and links them to thesame CVEs. Each answer is checked against original fields
+or passages. It is an evidence explorer, not a vulnerability scanner or automated patch-priority engine.
+1 Problem, project selection and practical value
+Problem. Vulnerabilities threaten systems and data. Flat KEV tables allow filters but obscure cross-vendor paths and
+impact statements buried in text; ambiguous labels such asMultiple Products can also invite unsupported claims.Why
+this project? We selected it for five reasons:(1) practical needfor accountable vulnerability analysis;(2) official,
+free and verifiable datafrom CISA;(3) graph-suited relationshipsamong vendors, products, CVEs and CWEs;(4)
+research potentialin measuring source-supported knowledge gained from text; and(5) feasible implementationin
+Python without expensive hardware or model training. Tables/SQL remain appropriate for simple filters; a KG makes
+multi-hop evidence paths explicit, not inherently faster.Users, purpose and limits.IT administrators, analysts and
+students can followVendor→ Product→ CVE→ CWE paths and inspect original evidence. The research tests traceable
+domain queries (Q1–Q2) and knowledge added through validated extraction (Q4–Q5). It covers cataloged KEV entries, not
+all CVEs, installed exposure or automated patch prioritization.
+2 Essential technical concepts and operation
+Keyword Meaning here, including why it matters
+KG / property
+graph
+A network of typedentities (nodes), directed labeledrelations (edges) and attributes; enables traversals (graph
+joins), not merely keyword lookup.
+CVE / Vulnerabil-
+ity
+Common Vulnerabilities and Exposures ID for a particular disclosed flaw, e.g.,CVE-2026-20320; not a product
+or a CWE type.
+CWE / Weakness MITRE Common Weakness Enumeration class, e.g.,CWE-611; several CVEs can share one underlying weakness
+[S5].
+KEV / CISA CISA catalog of vulnerabilities with evidence of real-world exploitation; it is not a list of all CVEs [S1].
+Ransomware / RW Ransomware is malicious software or an extortion attack that may encrypt or steal data and demand payment.
+Here RW is the CISAknownRansomwareCampaignUse field: Known = confirmed ransomware-campaign use;
+Unknown = not confirmed,not proven safe.
+NER / extraction Detect text mentions of impacts (e.g., disclosure or remote code execution) inshortDescription; verify them
+before creating edges.
+Entity matching Decide whether mentions identify the same entity; leave ambiguous names unresolved instead of guessing.
+Provenance / base-
+line
+Provenance records the original field or text passage and frozen dataset; baseline is the reference method for
+evaluation.
+Principle. Official fields→ normalized IDs→ typed nodes/edges→ provenance checks→ multi-hop queries. Task 2 adds
+text-supported Impact nodes to the same CVEs. Source passages, not model outputs, justify facts.
+3 Authoritative, inspectable data (source and scope)
+Primary publisher:CISA KEV, available through the official catalog and CISA-maintainedcisagov/kev-data repository
+[S1–S3]. The verified official JSON feed reports version2026.11.13, release time 13 Nov 2026 at 20:24 UTC, and1,781
+catalog entries[S2]. These arepublisher metadata, not locally measured graph statistics. CISA supplies the original JSON
+and CSV plus a JSON Schema [S2–S4]. No subscription is required.Secondary references: MITRE CWE definitions
+explain weakness classes [S5]; NIST NVD is an optional per-CVE comparison, not the primary source of KEV claims [S6].
+Reading the source fields.The following are original KEV field names; examples E01, E03 and E08 appear in the
+10-row evidence table.
+Official source field(s) Meaning and intended modeling treatment
+cveID; vendorProject; product Examples: CVE-2022-41082; Microsoft; Exchange Server. Product IDs are vendor-scoped, not
+inferred versions.
+cwes; dateAdded; dueDate E03 has [CWE-732,CWE-862]; E08 was added 2022-09-30 and has action due date 2022-10-21 (not
+attack date).
+knownRansomwareCampaignUse;
+forensicTriage
+E08: Known ransomware-campaign use; forensicTriage is a separate Yes/No requirement. Un-
+known is not No.
+shortDescription;
+requiredAction; notes
+Original vulnerability text for Task 2; official actions and reference links; preserve every value
+unchanged.
+Interpretation: RW describes evidence of ransomware-campaign use, not a severity score or prediction. Task 1 uses a frozen snapshot;
+Task 2 reads the same CVEs’ original descriptions. Save time, SHA-256 and count; confirm scope with the instructor.
+Huang Danyang | 17 November 2026 1/4
+CYBERSECURITY VULNERABILITY KNOWLEDGE GRAPH PROJECT PROPOSAL
+4 Knowledge graph schema, identity and source-to-graph proof
+Vendor
+vendor key
+Product
+vendor + label
+Vulnerability
+exact CVE ID
+Weakness
+exact CWE ID
+Impact (Task 2)
+normalized concept
+LISTS AFFECTED_BY HAS_CWE
+REPORTS_IMPACT
+Modeling policy.Use CVE/CWE strings as canonical IDs; keep vendor IDs source-qualified and product IDs scoped by
+vendor. A Multiple Products entry is agroup label, not proof of individual vulnerable versions. A many-to-many relation
+is represented by separate edges; do not merge same-looking names without identity evidence. Each fact carriescveID +
+field/passage + snapshot hash + source URL + assertion type . A source document is evidence,not a substitute
+for traversing domain relationships.
+5 Ten real CISA rows for direct review
+All values below are from individually identifiable entries in CISA JSON [S2] (selected evidence records E01–E10); dates aredateAdded.
+Descriptions in the rightmost column are short explanatory paraphrases, not original extraction text. CWE values are source IDs. RW
+K=Known campaign use,U=Unknown (unconfirmed). Each row is a real CVE, not a simulated example.
+CVE suffix Vendor / product (source la-
+bel)
+CWE; RW Date added Impact summary (paraphrased)
+2026-20320 Cisco / BroadWorks 611; U 2026-11-10 Remote access to configuration infor-
+mation.
+2026-124194 Microsoft / Office 356; U 2026-11-10 Network spoofing.
+2026-123039 Check Point / Multiple Products 732,862; U 2026-11-13 Authenticated local command execu-
+tion as root.
+2026-114713 UnrealIRCd / UnrealIRCd 140; U 2026-11-13 Linked-server command injection.
+2022-27926 Synacor / Zimbra Collaboration
+Suite (ZCS)
+79,138; U 2023-04-03 URL-parameter XSS.
+2022-42948 Fortra / Cobalt Strike 79,116; U 2023-03-30 Possible remote code execution.
+2022-39197 Fortra / Cobalt Strike 20,79; U 2023-03-30 Teamserver XSS; possible remote code
+execution.
+2022-41082 Microsoft / Exchange Server 502; K 2022-09-30 Authenticated remote code execution.
+2022-27925 Synacor / Zimbra Collaboration
+Suite (ZCS)
+22; K 2022-08-11 Arbitrary file upload; possible remote
+code execution.
+2022-37042 Synacor / Zimbra Collaboration
+Suite (ZCS)
+23; K 2022-08-11 Authentication bypass; chain-related
+RCE.
+How to read: each row links a vendor/product label to one CVE and zero or more CWE categories; the last column isour paraphrase,
+not extraction input. TheCVE- prefix is omitted in the first column only to save space. Full original labels, exact CVEs, dates and flags
+are preserved in the accompanying 10-row verification CSV. “RCE” means remote code execution; “XSS” means cross-site scripting.
+Original text excerpts for Task 2 (not paraphrases).E01, shortDescription: “could allow an unauthenticated,
+remote attacker to read sensitive configuration information on an affected system.” E08,shortDescription: “Microsoft
+Exchange Server contains an unspecified vulnerability that allows for authenticated remote code execution.” These are
+evidence-bearing passages. The qualifiersunauthenticated and authenticated must remain attached to the correct CVE.
+6 Five explicit published facts mapped to the schema
+These five assertions are derived from the exact field combinations in the table above; the final column tells the reader how to audit the
+graph edge.
+Fact Graph fact / meaning How to verify against CISA
+[S2]
+F1 Vendor(Check Point) LISTS Product(Multiple Products) ; do not expand the
+group without additional proof.
+E03: vendorProject, product.
+F2 Product(Multiple Products) AFFECTED_BY CVE-2026-123039 . E03: product, cveID.
+F3 CVE-2026-123039 HAS_CWE 732 and 862: two edges. E03: both values of cwes.
+F4 Cisco → BroadWorks → CVE-2026-20320 → CWE-611. E01: all four original fields.
+F5 CVE-2022-41082 has Known ransomware flag; connected to Microsoft Exchange
+Server.
+E08: ransomware-status, vendor
+and product fields.
+Evidence example. For E03 store CVECVE-2026-123039, source field cwes, values CWE-732 and CWE-862, relation
+HAS_CWE, snapshot SHA-256 and the exact source URL. For Task 2 the extra evidence must include original text, character
+offsets / sentence locator, qualifier, extraction rule and manual decision. No claim is added from mere co-occurrence.
+Huang Danyang | 17 November 2026 2/4
+CYBERSECURITY VULNERABILITY KNOWLEDGE GRAPH PROJECT PROPOSAL
+7 Five research questions: answers, graph paths and checks
+Each question includes its use, graph reasoning, one checkableexample and verification method. These examples are not claimed to be
+the exhaustive final result of a full-dataset run. Q1 and Q2 follow multiple domain edges; Q5 combines structured and text-derived facts.
+Q1 | Task 1, multi-hop: Which CVEs and weakness classes are associated with a chosen vendor’s cataloged
+products? Why useful:a vendor-level navigation path links product entries to a defensible list of CVEs and technical
+weakness categories. Traversal: Vendor → Product → CVE → CWE (three directed domain relations). Expected
+example: Cisco→ BroadWorks→ CVE-2026-20320→ CWE-611 (E01). Verification: locate E01 by exact CVE in official
+JSON; compare vendorProject, product, cveID, cwes separately, and save the returned path with evidence IDs.Answer
+scope: the KEV snapshot, not every flaw in Cisco software.
+Q2 | Task 1, multi-hop: Which CWE types are shared by vulnerabilities listed under two different vendors?
+Why useful:discover cross-vendor patterns without confusing distinct CVEs or claiming shared root causes.Traversal:
+Vendor → Product → CVE → CWE ← CVE ← Product ← Vendor; comparedistinct vendor IDs. Expected example:
+CWE-79 connects Synacor/Zimbra CVE-2022-27926 (E05) and Fortra/Cobalt StrikeCVE-2022-39197 (E07). Verification:
+inspect cwes and identities in two independent source entries; deduplicate repeated imports and repeat-CWE values. The
+answer is a shared category,not proof that two exploitation mechanisms are identical.
+Q3 | Task 1, structured filter: Which listed CVEs have known ransomware use and what are their product
+labels and due dates? Why useful:quickly retrieve publisher-confirmed ransomware-use flags and the catalog’s action
+metadata. Method: filter knownRansomwareCampaignUse=Known, then traverseCVE ← Product ← Vendor. Expected
+example: Microsoft Exchange Server,CVE-2022-41082, dueDate=2022-10-21 (E08). Verification: compare four original
+fields in E08; also inspect E09/E10 for additional sample matches.Known reports evidence of ransomware-campaign use,
+not that the software itself is ransomware;Unknown is unconfirmed; dueDate is an action deadline, not an attack date.
+Q4 | Task 2, text extraction: Which product vulnerabilities explicitly describe information disclosure,
+spoofing or command execution? Why useful:convert otherwise unstructured descriptions into queryable security
+outcomes. Method: split shortDescription into passages, detect an impact mention, validate it is asserted about the
+current CVE, normalize to anImpact type, then createCVE REPORTS_IMPACT Impact . Traversal: Product → CVE →
+Impact. Expected examples: Cisco/BroadWorks/E01→ information disclosure; Microsoft/Office/E02→ spoofing.
+Verification: show the original supporting phrase, assertion scope, qualifier and acceptance decision. A mentioned second
+CVE, negation or uncertain interpretation must not silently produce an unsupported edge.
+Q5 | Task 2, structured + text: Which Known-ransomware CVEs also explicitly report remote code
+execution in their own descriptions? Why useful:join reliable structured status with a new text-extracted impact
+without treating either as a guess.Method: filter the structured Known flag, then join on thesame CVE ID to its
+validated REPORTS_IMPACT → RCE edge; return vendor/product and both evidence records.Expected example: E08,
+CVE-2022-41082, Microsoft Exchange Server; the text describesauthenticated remote code execution. Verification:
+independently inspect the source status field and originalshortDescription; keep authentication qualifier; do not transfer
+outcomes between CVEs mentioned as attack-chain partners.Before/after: Task 1 cannot answer the combined condition
+from structured relations alone; Task 2 should answer it after supported extraction, with errors measured.
+Question acceptance and stage boundary
+Task 1:execute and save Q1–Q3 (at least one multi-hop) with explanations, graph statistics and manual source checks.
+Task 2:rerun all Q1–Q5; report which answers changed after extraction, and disclose unsupported or still-unanswerable
+cases. Queries traverse domain entities, never justCVE → SourceDocument → ....
+Huang Danyang | 17 November 2026 3/4
+CYBERSECURITY VULNERABILITY KNOWLEDGE GRAPH PROJECT PROPOSAL
+8 Reproducible construction, source auditing and evaluation
+Implementation (low computational cost). Task 1: Python 3.10+, csv/json/hashlib, networkx; obtain CISA
+JSON/CSV/schema, freeze snapshot and hash, validate row/ID count, normalize missing values, create nodes and allowed
+directed edges, export GraphML plus node/edge CSV, and preserve deterministic graph-query outputs. A terminal program is
+sufficient; interactive browser visualization is optional. Repeated ingestion must be idempotent.Task 2:sentence segmentation
+and rule/regex baseline to extract Impact candidates from exactshortDescription; validate relation direction, supporting
+text and negation/uncertainty, then connect accepted claims to existing CVEs (never a separate graph). The controlled change
+is context-aware extraction or matching rules, tested on the same held-out set.LLM use: OpenAI Codex assists with coding,
+debugging, test design and report drafting; it does not supply graph facts. In Task 2, LLM extraction is optional; preserve
+available tool/model names, versions, prompts, dates, settings and raw outputs, and permit offline reproduction without fresh
+calls.
+Research contribution and technology choice.The study evaluatesanswer traceability and knowledge coverage , not a
+claim that a graph database always outperforms SQL. Q1–Q2 demonstrate explicit domain-path traversal; Q3 checks that
+ordinary structured filters remain correct; Q4–Q5 test the additional, evidence-supported knowledge obtained from descriptions.
+Comparing a rule-based baseline with a context-aware variant measures extraction quality rather than assuming the new
+method is superior.
+9 Quality assurance and quantitative comparison
+• Graph integrity: unique cveID and deterministic vendor/product/CWE keys; required fields and formats; relation
+type/direction and endpoint existence; missing/empty CWE as missing, not zero; source reference on every fact; unchanged
+counts after reimport.
+• Source spot check:manually auditat least tenfacts or multi-edge paths spanning vendors, the E03 multi-CWE/group
+label, E08 Known flag and at least one ambiguous/missing source field if observed; record confirmed, corrected or unresolved
+status, the exact CVE and source field.
+• Evaluation sample (teacher approval required):propose 30 held-out passagesstratified across impact families,
+vendors, qualifiedstatementsandno-impact/ambiguousexamples; excludedevelopmentexamplesandnear-duplicatepassages.
+A human annotator independently verifies all in-schema entity mentions, canonical matches, relation endpoints/direction
+and supporting evidence.
+• Fair baseline comparison:run original and improved extraction onthe same untouched reference sample ; record TP, FP
+and FN, thenP = T P/(T P + F P), R = T P/(T P + F N), and F1 = 2T P/(2T P + F P + F N) separately for entities and
+relations. For matching report correct / total checked / unresolved. Preserve raw pre-correction outputs and analyze false
+merges, unsupported relationships, negation and chain-transfer mistakes. No fixed accuracy threshold is claimed.
+10 Work plan, defense materials and contingency
+Stage Working dates (2026) Evidence to deliver and defend
+Proposal (20 pt) Revised / shown 17 Nov Updated four-page plan, five questions, Schema, real-source records and an explicit
+work plan. This revision doesnot extend the original course deadline.
+Task 1 (20 pt) Review 17 Nov; submit
+by 1 Dec
+Frozen data and SHA-256, Python graph builder, three queries, graph export,
+checks, README and public GitHub repository; ten manual reviews must be
+completed before claiming sign-off.
+Task 2 (40 pt) Discuss 15 Dec; credit
+day
+Add text-derived relations to the same KG; prepare a 30-passage held-out human
+reference (subject to approval), baseline comparison, error review and before/after
+Q1–Q5 results.
+Schedule note.The course originally set the Proposal deadline at 3 November 2026; this document is a 17 November revision
+for review, not a revised official deadline.
+Defense demonstration. Open official CISA data; locateCVE-2026-123039 and show two cwes; follow Cisco, BroadWorks
+and E01 as a multi-hop path; compare E05 and E07 atCWE-79; show E08 structured flag and (later) its authenticated-RCE
+source passage. Display one evidence record, the snapshot’s SHA-256 and a query result. Supply exact run commands and
+the raw file snapshot or its retrieval procedure. Fallbacks: use the SHA-256-verified local snapshot if CISA is offline; use
+deterministic local rules when the model/API is unavailable; export CSV/JSON if the GUI fails.
+11 Official source register and verification protocol
+Ref. Official publisher, exact downloadable resource (hyperlinks are live)
+[S1] CISA canonical Known Exploited Vulnerabilities catalog and CISA-maintained GitHub repository.
+[S2] CISA official KEV JSON; official KEV CSV. File names:known_exploited_vulnerabilities.json/.csv.
+[S3] CISA JSON Schema (field definitions and formats); Git history allows later commit pinning.
+[S4] CISA repository README/licensing and update policy (CC0; synchronized mirror).
+[S5] MITRE CWE-611, CWE-79 and CWE index: names and categories, not proof of any CVE’s assignment.
+[S6] NIST NVD per-CVE example for optional cross-check; original CISA fields remain primary.
+Local verification protocol (Python, no key/GPU): download the three files, record retrieval timestamp and SHA-256, validate JSON
+count equals len(vulnerabilities) and CSV rows, confirmcveID uniqueness, then compare E01–E10 to their original fields. The
+separately supplied fetch_official_data.py and verify_example_ledger.py implement these checks. A live/develop/ URL alone is
+not an immutable snapshot. The Task 1 prototype is measured separately; the ten human source checks and Task 2 held-out evaluation
+are not claimed complete.
+Huang Danyang | 17 November 2026 4/4

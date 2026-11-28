@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "session_id": "s_4df3495c2fffc8c34762f97a0a3a24e1",
+  "status": "ready",
+  "observed_at": "2026-11-28T17:47:51Z",
+  "page": {
+    "url_path": "",
+    "title": "app"
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "app"
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "title",
+            "props": {
+              "body": "Text evidence and vulnerability impacts"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "CISA KEV · 2026.11.13 · impact-v1"
+            }
+          },
+          {
+            "type": "header",
+            "props": {
+              "body": "Input checks"
+            }
+          },
+          {
+            "type": "metric",
+            "props": {
+              "label": "Source records",
+              "value": 1781,
+              "label_visibility": "visible"
+            }
+          },
+          {
+            "type": "json",
+            "props": {
+              "body": {
+                "catalog_version": "2026.11.13",
+                "csv_json_field_equality": true,
+                "records": 1781,
+                "sha256_matches": {
+                  "known_exploited_vulnerabilities.csv": true,
+                  "known_exploited_vulnerabilities.json": true,
+                  "known_exploited_vulnerabilities_schema.json": true
+                },
+                "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+                "unique_cves": true
+              },
+              "expanded": true
+            }
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "segmented_control",
+            "key": "t2_lang",
+            "props": {
+              "label": "中文 | English | Русский",
+              "options": [
+                "中文",
+                "English",
+                "Русский"
+              ],
+              "selection_mode": "single",
+              "required": true,
+              "disabled": false,
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "English"
+          },
+          {
+            "type": "radio",
+            "key": "t2_stage",
+            "props": {
+              "label": "Experiment stage",
+              "options": [
+                "Input checks",
+                "Extraction protocol",
+                "Human reference sample",
+                "Baseline",
+                "Context method",
+                "Extended graph",
+                "Q1–Q5 queries",
+                "Evaluation and errors",
+                "Automated tests"
+              ],
+              "disabled": false,
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Input checks"
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Huang Danyang · Task 2"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "20261128T172900Z"
+            }
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "t2_lang",
+      "kind": "value",
+      "type": "segmented_control",
+      "label": "中文 | English | Русский"
+    },
+    {
+      "key": "t2_stage",
+      "kind": "value",
+      "type": "radio",
+      "label": "Experiment stage"
+    }
+  ]
+}

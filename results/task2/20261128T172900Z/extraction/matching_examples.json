@@ -1,0 +1,463 @@
+{
+  "merged_mentions_same_concept": [
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:SPOOFING",
+      "cve": "CVE-2026-124194",
+      "decision": "accepted",
+      "end": 161,
+      "evidence_id": "t2e:3b31b7926c621b3bd6a0220200ada65d3e95f47bc8a00440c2cc660f6225bb12",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:SPOOFING",
+      "impact_type": "SPOOFING",
+      "mention": "spoofing",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
+      "other_cves": [],
+      "passage": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
+      "passage_end": 177,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/2/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [
+          {
+            "end": 76,
+            "start": 65,
+            "text": "potentially"
+          }
+        ],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/SPOOFING",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 153
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:SPOOFING",
+      "cve": "CVE-2026-102764",
+      "decision": "accepted",
+      "end": 72,
+      "evidence_id": "t2e:f8d88d5fafb6c68a699256a8ababdd2a1cfa37b95e367c1aa0c37d8feb308567",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:SPOOFING",
+      "impact_type": "SPOOFING",
+      "mention": "spoofing",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
+      "other_cves": [],
+      "passage": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
+      "passage_end": 166,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/33/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [
+          {
+            "end": 97,
+            "start": 92,
+            "text": "could"
+          }
+        ],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/SPOOFING",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 64
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:SPOOFING",
+      "cve": "CVE-2026-104935",
+      "decision": "accepted",
+      "end": 67,
+      "evidence_id": "t2e:602175b44f6e7cc34266662ea599121723ab92089e9ce372dde9c646daf95111",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:SPOOFING",
+      "impact_type": "SPOOFING",
+      "mention": "spoofing",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote unauthenticated attacker to execute arbitrary commands.",
+      "other_cves": [],
+      "passage": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote unauthenticated attacker to execute arbitrary commands.",
+      "passage_end": 158,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/40/shortDescription",
+      "qualifiers": {
+        "authentication": "unauthenticated",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [
+          {
+            "end": 118,
+            "start": 103,
+            "text": "unauthenticated"
+          }
+        ],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/SPOOFING",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 59
+    }
+  ],
+  "reason": "Controlled concept vocabulary, context gating, original CVE identities retained.",
+  "separate_concepts": [
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:RCE",
+      "cve": "CVE-2026-109618",
+      "decision": "accepted",
+      "end": 108,
+      "evidence_id": "t2e:5ab2a32983ef2d0516a389c9399693db29fd756de89f2ed596f4b26edf7bf91c",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:RCE",
+      "impact_type": "RCE",
+      "mention": "remote code execution",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
+      "other_cves": [],
+      "passage": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
+      "passage_end": 109,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/23/shortDescription",
+      "qualifiers": {
+        "authentication": "unauthenticated",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [
+          {
+            "end": 86,
+            "start": 71,
+            "text": "unauthenticated"
+          }
+        ],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/RCE",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 87
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:CODE_EXECUTION",
+      "cve": "CVE-2026-125350",
+      "decision": "accepted",
+      "end": 137,
+      "evidence_id": "t2e:696394bc8aa29b6f53219d51901bfba7a32189859daabb7bd7dc8f226bda7ea0",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:CODE_EXECUTION",
+      "impact_type": "CODE_EXECUTION",
+      "mention": "execute arbitrary code",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "other_cves": [],
+      "passage": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage.",
+      "passage_end": 189,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/7/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [
+          {
+            "end": 87,
+            "start": 82,
+            "text": "could"
+          }
+        ],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/CODE_EXECUTION",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 115
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": "impact:COMMAND_EXECUTION",
+      "cve": "CVE-2026-111560",
+      "decision": "accepted",
+      "end": 247,
+      "evidence_id": "t2e:e49e32007b1c0ff2391b91a396335399a62afcc4b1b348a5b5e2690c6f4dee6d",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:COMMAND_EXECUTION",
+      "impact_type": "COMMAND_EXECUTION",
+      "mention": "OS command injection",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
+      "other_cves": [],
+      "passage": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability.",
+      "passage_end": 262,
+      "passage_start": 0,
+      "pointer": "/vulnerabilities/5/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": false,
+        "conditions": [],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "literal in-schema mention",
+      "rule_id": "impact-v1/COMMAND_EXECUTION",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 227
+    }
+  ],
+  "unresolved": [
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": null,
+      "cve": "CVE-2023-22894",
+      "decision": "unresolved",
+      "end": 435,
+      "evidence_id": "t2e:d4b2aadc6b23a652c0566e0775e91ea79a7b4e624496e86a7b4af1bdf308ced4",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:RCE",
+      "impact_type": "RCE",
+      "mention": "remote code execution",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. This vulnerability can be chained with CVE-2023-22621 to achieve remote code execution.",
+      "other_cves": [
+        "CVE-2023-22621"
+      ],
+      "passage": "This vulnerability can be chained with CVE-2023-22621 to achieve remote code execution.",
+      "passage_end": 436,
+      "passage_start": 349,
+      "pointer": "/vulnerabilities/44/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": true,
+        "conditions": [
+          {
+            "end": 382,
+            "start": 375,
+            "text": "chained"
+          }
+        ],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "other-CVE or chain-dependent attribution",
+      "rule_id": "impact-v1/RCE",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 414
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": null,
+      "cve": "CVE-2026-60137",
+      "decision": "unresolved",
+      "end": 238,
+      "evidence_id": "t2e:bd84ab493343adcac88d6219e9279b085215e95c9f887a77d71462ba06e24bb1",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:RCE",
+      "impact_type": "RCE",
+      "mention": "remote code execution",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "WordPress Core contains a SQL injection vulnerability when a plugin or theme passes untrusted input to the parameter. This vulnerability can be chained with CVE-2026-63030 to allow an unauthenticated attacker to gain remote code execution on default WordPress installations.",
+      "other_cves": [
+        "CVE-2026-63030"
+      ],
+      "passage": "This vulnerability can be chained with CVE-2026-63030 to allow an unauthenticated attacker to gain remote code execution on default WordPress installations.",
+      "passage_end": 274,
+      "passage_start": 118,
+      "pointer": "/vulnerabilities/130/shortDescription",
+      "qualifiers": {
+        "authentication": "unauthenticated",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [
+          {
+            "end": 199,
+            "start": 184,
+            "text": "unauthenticated"
+          }
+        ],
+        "chain_dependency": true,
+        "conditions": [
+          {
+            "end": 151,
+            "start": 144,
+            "text": "chained"
+          }
+        ],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "other-CVE or chain-dependent attribution",
+      "rule_id": "impact-v1/RCE",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 217
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": null,
+      "cve": "CVE-2024-8956",
+      "decision": "unresolved",
+      "end": 262,
+      "evidence_id": "t2e:5915ca55a47d8a62a4e235d82ef323c354878749e92f0a4c0c19f1edf0055dca",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:RCE",
+      "impact_type": "RCE",
+      "mention": "remote code execution",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "PTZOptics PT30X-SDI/NDI cameras contain an insecure direct object reference (IDOR) vulnerability that allows a remote, attacker to bypass authentication for the /cgi-bin/param.cgi CGI script. If combined with CVE-2024-8957, this can lead to remote code execution as root.",
+      "other_cves": [
+        "CVE-2024-8957"
+      ],
+      "passage": "If combined with CVE-2024-8957, this can lead to remote code execution as root.",
+      "passage_end": 271,
+      "passage_start": 192,
+      "pointer": "/vulnerabilities/578/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": true,
+        "conditions": [
+          {
+            "end": 194,
+            "start": 192,
+            "text": "If"
+          },
+          {
+            "end": 203,
+            "start": 195,
+            "text": "combined"
+          }
+        ],
+        "modality": [],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "other-CVE or chain-dependent attribution",
+      "rule_id": "impact-v1/RCE",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 241
+    },
+    {
+      "assertion_type": "text-supported rule extraction",
+      "canonical_match": null,
+      "cve": "CVE-2024-8963",
+      "decision": "unresolved",
+      "end": 302,
+      "evidence_id": "t2e:551c4a318906e06292929833a66a163032df1ac1a35665544671e2b4621da6f8",
+      "field": "shortDescription",
+      "human_review": "Pending",
+      "impact_id": "impact:COMMAND_EXECUTION",
+      "impact_type": "COMMAND_EXECUTION",
+      "mention": "execute arbitrary commands",
+      "method": "context",
+      "method_version": "dictionary-context-v1",
+      "ontology_sha256": "5e35cd4728a2fcb3455e10d786c4241f6cb9763d7abf8ffbf484aeba02cea1e9",
+      "original_text": "Ivanti Cloud Services Appliance (CSA) contains a path traversal vulnerability that could allow a remote, unauthenticated attacker to access restricted functionality. If CVE-2024-8963 is used in conjunction with CVE-2024-8190, an attacker could bypass admin authentication and execute arbitrary commands on the appliance.",
+      "other_cves": [
+        "CVE-2024-8190"
+      ],
+      "passage": "If CVE-2024-8963 is used in conjunction with CVE-2024-8190, an attacker could bypass admin authentication and execute arbitrary commands on the appliance.",
+      "passage_end": 320,
+      "passage_start": 166,
+      "pointer": "/vulnerabilities/601/shortDescription",
+      "qualifiers": {
+        "authentication": "unspecified",
+        "authentication_ambiguous": false,
+        "authentication_evidence": [],
+        "chain_dependency": true,
+        "conditions": [
+          {
+            "end": 168,
+            "start": 166,
+            "text": "If"
+          },
+          {
+            "end": 205,
+            "start": 191,
+            "text": "in conjunction"
+          }
+        ],
+        "modality": [
+          {
+            "end": 243,
+            "start": 238,
+            "text": "could"
+          }
+        ],
+        "negated": false,
+        "uncertain": false
+      },
+      "reason": "other-CVE or chain-dependent attribution",
+      "rule_id": "impact-v1/COMMAND_EXECUTION",
+      "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+      "source_url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "start": 276
+    }
+  ]
+}

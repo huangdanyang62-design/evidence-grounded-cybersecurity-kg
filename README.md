@@ -1,38 +1,105 @@
 # Evidence-Grounded Cybersecurity Vulnerability Knowledge Graph
-Author: Huang Danyang. Task 1 uses the frozen official CISA KEV snapshot, not the archived examples.
 
-## Quick start (PowerShell, Python 3.14 tested)
+**Author — Huang Danyang**
+
+A CISA Known Exploited Vulnerabilities (KEV) knowledge graph with field-level provenance, text-supported Impact extraction and Chinese, English and Russian exploration interfaces.
+
+## Submission status
+
+| Stage | Current status |
+|---|---|
+| Task 1 | Structured graph built and tested. Frozen inputs, exports and Q1-Q3 results are preserved. |
+| Task 2 | Text extraction, graph extension and Q4-Q5 implemented. Thirty held-out passages are prepared. Human annotations, teacher approval and final P/R/F1 evaluation are Pending. |
+| Verification | Saved local run has 60 passing tests and 28 recorded browser checks. |
+
+Ten Task 1 source reviews were confirmed by the author. The revised Proposal additionally specifies CVE-2022-41082 for human checking. That CVE is machine-checked and demonstrated but absent from the ten signed rows, so its additional human confirmation remains Pending. Individual defense and final Task 2 evaluation are outstanding.
+
+## Frozen inputs and measured results
+
+Catalog version **2026.11.13**, with **1,781** records. Original bytes, source URLs, download time and SHA-256 are retained in [the snapshot manifest](data/raw/snapshot_manifest.json).
+
+| Result | Task 1 | Task 2 |
+|---|---:|---:|
+| Nodes | 3,019 | 3,028 |
+| Directed relationships | 4,260 | 5,550 |
+| Impact concepts | 0 | 9 |
+| REPORTS_IMPACT edges | 0 | 1,290 |
+
+Task 1 models Vendor → LISTS → Product → AFFECTED_BY → Vulnerability → HAS_CWE → Weakness. Task 2 adds Vulnerability → REPORTS_IMPACT → Impact to the same CVEs.
+
+The baseline produced 1,436 mention candidates. Context eligibility accepted 1,403, rejected 6 and left 27 unresolved. Machine acceptance remains distinct from human review. Lexical rules have limited coverage and syntactic understanding.
+
+## Install
+
+Python 3.14 was used for recorded experiments.
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt -r requirements-ui.txt
-python src/kevkg.py build
-python src/kevkg.py query --vendor Cisco
-python src/kevkg.py validate
-python -m pytest -q --junitxml=results/task1_full/tests.xml
-python scripts/audit_run.py
-python -m streamlit run src/app.py
 ```
-If Windows `python` points to the Store alias, use the installed interpreter's absolute path to create the venv. Current machine: `C:\Users\asus\AppData\Local\Programs\Python\Python314\python.exe`. Existing project-local dependencies can be used via `$env:PYTHONPATH="$PWD/.deps"`.
 
-## Actual results
-1,781 accepted records; 295 Vendors, 741 Products, 1,781 Vulnerabilities, 202 Weaknesses. Relations: 741 LISTS, 1,781 AFFECTED_BY, 1,738 HAS_CWE. Missing CWE: 175. Conflicting/rejected/duplicate records: 0 in this snapshot. Controlled tests exercise those cases. Cisco Q1: 104 rows; Q2: 101 shared categories; Q3: 361 Known CVEs.
+Graph construction and extraction use frozen local data and require no model calls.
 
-## Files and reproduction
-`data/raw/snapshot_manifest.json` identifies frozen bytes, retrieval time, source URLs and SHA-256. `src/kevkg.py` implements import, validation, queries and exports. `results/task1_full/` contains graph JSON/GraphML, tables, evidence, queries, statistics and actual logs. `scripts/audit_run.py` independently rebuilds twice and compares content hashes. `data/examples` and old sample outputs are historical examples only.
+## Task 1
 
-The JSON and CSV are compared field by field in pytest. Rebuild uses frozen local files without network calls. `scripts/freeze_official.py` downloads the current feed and overwrites raw files; do not run it to reproduce this version. Archive a new snapshot separately for future work. The source URL is a mutable develop URL; local hashes freeze the downloaded content, but no upstream commit was pinned.
+```powershell
+python src/kevkg.py validate
+python src/kevkg.py build --out results/task1_reproduced
+python src/kevkg.py query --vendor Cisco --out results/task1_reproduced
+python -m streamlit run src/app.py --server.port 8501
+```
 
-UI: five tabs, bounded neighborhoods (100 nodes), search, node properties, query path display, CSV/JSON download, original record and evidence ID lookup. Missing CWE and Unknown status must not be interpreted as absence of exploitation. Shared CWE does not establish identical vulnerabilities or direct product links. No Impact extraction is performed.
+Open http://localhost:8501. Saved queries have 104 Cisco Q1 paths, 101 Q2 shared-CWE categories and 361 Q3 Known records. Unknown ransomware status remains unconfirmed. Shared CWE establishes a category association.
 
-## Submission status
-Huang Danyang confirmed all ten human source checks on 2026-11-17 in `docs/manual_source_check_Huang_Danyang_CONFIRMED.csv`. The original candidate worksheet is retained for reproducibility. Public repository publication has not been performed. See acceptance matrix for final status. LLM assistance: OpenAI Codex implemented and tested code; no LLM output is a graph fact. Exact model identifier was not exposed in this run.
+## Task 2
 
-## Data attribution and publication
-CISA KEV: https://github.com/cisagov/kev-data (official repository; CC0 data). Preserve original attribution and manifest. MITRE CWE identifiers are retained as source identifiers; no CWE descriptions have been copied. No credentials are needed. Exclude .deps, .venv, caches and temporary browser files. Review files before publishing; do not publish signed human-review personal details without consent.
+```powershell
+python -m streamlit run task2/app.py --server.port 8772
+```
 
-## Trilingual interface upgrade
-Choose 中文 / English / Русский in the sidebar. All five views use centralized translations in src/i18n.py. Graph controls support drag, zoom, pan, selected-node evidence, pin/unpin, pause/resume and reset. Default 45 nodes; hard cap 150; above 80 nodes starts static. Widget state is session-persistent; graph positions and selection use browser session storage scoped to the session and subgraph. Original evidence is never translated. See docs/UI_GUIDE_RU.md and results/task1_full/ui_upgrade for actual screenshots. Automated suite: 31 passed in tests_upgrade.log. Browser checks are recorded separately; do not infer unrecorded interactions passed.
-See docs/GRAPH_CONTROLS.md for the trilingual controls and local spring layout behavior.
-Final UI acceptance and live coordinate samples are in results/task1_full/ui_final. The local spring renderer batches redraws and defaults to stable mode above 100 nodes.
-Final submission materials are indexed in FINAL_TASK1_ACCEPTANCE.md. See docs/MANUAL_SOURCE_REVIEW_CN.md and docs/GITHUB_SUBMISSION.md for the remaining student steps.
+Open http://localhost:8772. The app loads the experiment named in task2/latest_run.txt. It displays original highlighted evidence, method outputs, Q1-Q5, JSON/CSV downloads and bounded interactive graph paths.
+
+The saved run is **20261128T172900Z**. Q4 has 1,293 path rows, including separate authentication conditions where present. Q5 has 83 result rows joining the original Known status and explicit RCE evidence for the same CVE. Q1-Q3 match the Task 1 results exactly.
+
+To create an independent run while retaining archived results:
+
+```powershell
+python -m task2.run prepare --new-run
+python -m task2.run sample
+python -m task2.run baseline
+python -m task2.run context
+python -m task2.run build
+python -m task2.run evaluate
+```
+
+Evaluation stays Pending until the actual human reference and teacher approval are supplied. Sampling refuses to overwrite an existing frozen reference. To reopen the archived run, restore task2/latest_run.txt to 20261128T172900Z.
+
+## Verify
+
+```powershell
+python -m pytest tests task2/tests -q
+python -m task2.audit
+```
+
+The recorded local log and JUnit XML are in results/task2/20261128T172900Z/tests/. Browser checks and actual drag coordinates are in browser_checks.json. The 60-test result describes the saved local execution. No GitHub Actions execution is claimed.
+
+Browser scripts require Node.js, Playwright and Chrome. Configure TASK2_PLAYWRIGHT for your installation before running task2/browser_test.cjs. Historical scripts may contain the author's local runtime paths. The Python application does not require Node.js.
+
+## Assessment materials
+
+- [Task 1 acceptance](FINAL_TASK1_ACCEPTANCE.md) and [original Task 1 README](docs/TASK1_README.md).
+- [Task 2 acceptance](FINAL_TASK2_ACCEPTANCE.md), [requirements matrix](task2/REQUIREMENT_COMPLIANCE_MATRIX.md) and [methods](task2/docs/PROTOCOL.md).
+- [Task 1 graph and query results](results/task1_full/).
+- [Task 2 graph, raw predictions and results](results/task2/20261128T172900Z/).
+- [Screenshot index](results/task2/20261128T172900Z/screenshot_index.csv) and [report materials](results/task2/20261128T172900Z/report_assets/).
+- [Task 1 report](docs/Task1_Report_Huang_Danyang.pdf) with LaTeX source in the same directory.
+- [Human annotation instructions](task2/docs/ANNOTATION_GUIDE_CN.md) and [trilingual UI guide](task2/docs/UI_GUIDE_ZH_EN_RU.md).
+
+Tag **task1-v1** preserves the initial structured graph stage. Tag **task2-development-v1** records the implemented text extension with human evaluation Pending. Historical logs retain their original dates and stage states. Root acceptance files and the current reference status describe remaining work.
+
+## Attribution and assistance
+
+CISA data retains its original CC0 dedication. Software is MIT licensed. The Impact vocabulary is project-defined impact-v1. Every added assertion retains an exact supporting passage, character offsets, source record location and snapshot hash.
+
+OpenAI Codex assisted implementation, debugging, tests and documentation. Extraction uses deterministic local rules. Human reference annotations are currently blank. Method versions, rules and raw outputs are retained for offline reproduction.

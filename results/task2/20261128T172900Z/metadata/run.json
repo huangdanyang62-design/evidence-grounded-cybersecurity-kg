@@ -1,0 +1,27 @@
+{
+  "author": "Huang Danyang",
+  "evaluation_status": "Pending",
+  "last_packaged_at_utc": "2026-11-28T17:51:03.172964+00:00",
+  "reference_annotations": "Pending",
+  "run_id": "20261128T172900Z",
+  "started_at_utc": "2026-11-28T17:29:01.504369+00:00",
+  "status": "Pending human reference, teacher approval and final evaluation",
+  "task1_baseline": {
+    "data/raw/README.md": "a9e61ffe2bb3a11446c02d7678c0fed8dac24b3fc7de976ab0dc7233cdddd667",
+    "data/raw/known_exploited_vulnerabilities.csv": "40f340245850fcf44a603e4dcfa247e7de0f85120b9199d6ba9da21c9ae0b28a",
+    "data/raw/known_exploited_vulnerabilities.json": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+    "data/raw/known_exploited_vulnerabilities_schema.json": "0d5865c98694c5bfba2c78a26caf814f406b3fce8bfb81bef79e99c7f288b0e7",
+    "data/raw/snapshot_manifest.json": "ef8a7edf9b210990c8265f4feccb8c233292d7137da855858c1cbe0f850378ef",
+    "docs/manual_source_check_Huang_Danyang_CONFIRMED.csv": "4df7887d10614cc54aa466d4d9ede6efe8ececd0904890fe315a5d51a973d6ce",
+    "src/app.py": "f69a396ec1ef1b421d4673a328b8ee8337a6a8fb322450f9a5c616d872acbabc",
+    "src/graph_ui.py": "03352d55943ba4bc445640dfa2898124b1fc369a5007eee321e76511d1283959",
+    "src/i18n.py": "1a0ff8f160cedb9d4bbf423d8ce7aa318027d5b3d727a2ea3ea9c50a94d2a89d",
+    "src/kevkg.py": "0c8e68bf6f5561dfda5c4a0175e9ee9170e45fdfe27a24b5d2f2532a77d388e2",
+    "src/render_figure.py": "7939cc0024be7b8838e575681773030caa333f1e5135b58fc5d42373e0d85735",
+    "src/visualize_html.py": "c43357d18cdc117a0d2f0f80e27361cd6e2cda551f6273325cba677f88ad1c00",
+    "tests/test_kevkg.py": "eb1ce21f6f45a33d0f83bde94836b0533a1cec6e450ef3f9b4160cc78c5718b1",
+    "tests/test_ui.py": "b540f613a309141c3a545e5a76ae30a9d5ec20f32ace77ae58114afecfd67a8b"
+  },
+  "teacher_approval": "Pending",
+  "technical_status": "Pass"
+}

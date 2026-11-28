@@ -1,0 +1,410 @@
+{
+  "started_at_utc": "2026-11-28T17:45:35.117Z",
+  "finished_at_utc": "2026-11-28T17:46:28.224Z",
+  "checks": [
+    "en context evidence highlights exact original RCE text",
+    "en Q1 results rendered",
+    "en Q2 results rendered",
+    "en Q3 results rendered",
+    "en Q4 results rendered",
+    "en Q5 results rendered",
+    "en impact filter reduces Q4 rows",
+    "actual graph node click, drag, settle and highlighted directed query edges",
+    "Impact graph pin and unpin",
+    "en bounded real extended graph",
+    "zh context evidence highlights exact original RCE text",
+    "zh Q1 results rendered",
+    "zh Q2 results rendered",
+    "zh Q3 results rendered",
+    "zh Q4 results rendered",
+    "zh Q5 results rendered",
+    "zh impact filter reduces Q4 rows",
+    "zh bounded real extended graph",
+    "ru context evidence highlights exact original RCE text",
+    "ru Q1 results rendered",
+    "ru Q2 results rendered",
+    "ru Q3 results rendered",
+    "ru Q4 results rendered",
+    "ru Q5 results rendered",
+    "ru impact filter reduces Q4 rows",
+    "ru bounded real extended graph",
+    "downloaded Q5 JSON exactly equals saved experimental result",
+    "language switching preserves selected CVE and current context page"
+  ],
+  "errors": [],
+  "graph_coordinates": {
+    "before": {
+      "x": -70,
+      "y": 106
+    },
+    "during": {
+      "x": 24,
+      "y": 142
+    },
+    "after": {
+      "x": 24,
+      "y": 142
+    }
+  },
+  "captures": [
+    {
+      "file": "screenshots/2026-11-28T17-45-40-352Z_en_context.png",
+      "captured_at_utc": "2026-11-28T17:45:40.352Z",
+      "run_id": "20261128T172900Z",
+      "stage": "context",
+      "language": "en",
+      "caption": "Actual context view in en",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-45-668Z_en_Q4.png",
+      "captured_at_utc": "2026-11-28T17:45:45.668Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4",
+      "language": "en",
+      "caption": "Actual Q4 view in en",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-45-790Z_en_Q4_evidence.png",
+      "captured_at_utc": "2026-11-28T17:45:45.790Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4_evidence",
+      "language": "en",
+      "caption": "Actual Q4_evidence view in en",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-46-949Z_en_Q5.png",
+      "captured_at_utc": "2026-11-28T17:45:46.949Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5",
+      "language": "en",
+      "caption": "Actual Q5 view in en",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-47-056Z_en_Q5_evidence.png",
+      "captured_at_utc": "2026-11-28T17:45:47.056Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5_evidence",
+      "language": "en",
+      "caption": "Actual Q5_evidence view in en",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-52-533Z_en_graph_dragging.png",
+      "captured_at_utc": "2026-11-28T17:45:52.533Z",
+      "run_id": "20261128T172900Z",
+      "stage": "graph_dragging",
+      "language": "en",
+      "caption": "Actual graph_dragging view in en",
+      "query_conditions": "CVE-2022-41082; 65px horizontal drag",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-52-909Z_en_graph.png",
+      "captured_at_utc": "2026-11-28T17:45:52.909Z",
+      "run_id": "20261128T172900Z",
+      "stage": "graph",
+      "language": "en",
+      "caption": "Actual graph view in en",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "graph/graph.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-54-064Z_en_evaluation.png",
+      "captured_at_utc": "2026-11-28T17:45:54.064Z",
+      "run_id": "20261128T172900Z",
+      "stage": "evaluation",
+      "language": "en",
+      "caption": "Actual evaluation view in en",
+      "query_conditions": "human reference Pending",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-45-56-958Z_zh_context.png",
+      "captured_at_utc": "2026-11-28T17:45:56.958Z",
+      "run_id": "20261128T172900Z",
+      "stage": "context",
+      "language": "zh",
+      "caption": "Actual context view in zh",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-02-235Z_zh_Q4.png",
+      "captured_at_utc": "2026-11-28T17:46:02.235Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4",
+      "language": "zh",
+      "caption": "Actual Q4 view in zh",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-02-371Z_zh_Q4_evidence.png",
+      "captured_at_utc": "2026-11-28T17:46:02.371Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4_evidence",
+      "language": "zh",
+      "caption": "Actual Q4_evidence view in zh",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-03-517Z_zh_Q5.png",
+      "captured_at_utc": "2026-11-28T17:46:03.517Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5",
+      "language": "zh",
+      "caption": "Actual Q5 view in zh",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-03-631Z_zh_Q5_evidence.png",
+      "captured_at_utc": "2026-11-28T17:46:03.631Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5_evidence",
+      "language": "zh",
+      "caption": "Actual Q5_evidence view in zh",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-07-307Z_zh_graph.png",
+      "captured_at_utc": "2026-11-28T17:46:07.307Z",
+      "run_id": "20261128T172900Z",
+      "stage": "graph",
+      "language": "zh",
+      "caption": "Actual graph view in zh",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "graph/graph.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-08-452Z_zh_evaluation.png",
+      "captured_at_utc": "2026-11-28T17:46:08.452Z",
+      "run_id": "20261128T172900Z",
+      "stage": "evaluation",
+      "language": "zh",
+      "caption": "Actual evaluation view in zh",
+      "query_conditions": "human reference Pending",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-11-335Z_ru_context.png",
+      "captured_at_utc": "2026-11-28T17:46:11.335Z",
+      "run_id": "20261128T172900Z",
+      "stage": "context",
+      "language": "ru",
+      "caption": "Actual context view in ru",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-16-618Z_ru_Q4.png",
+      "captured_at_utc": "2026-11-28T17:46:16.618Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4",
+      "language": "ru",
+      "caption": "Actual Q4 view in ru",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-16-735Z_ru_Q4_evidence.png",
+      "captured_at_utc": "2026-11-28T17:46:16.735Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q4_evidence",
+      "language": "ru",
+      "caption": "Actual Q4_evidence view in ru",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q4_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-17-912Z_ru_Q5.png",
+      "captured_at_utc": "2026-11-28T17:46:17.912Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5",
+      "language": "ru",
+      "caption": "Actual Q5 view in ru",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "selected row"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-18-013Z_ru_Q5_evidence.png",
+      "captured_at_utc": "2026-11-28T17:46:18.013Z",
+      "run_id": "20261128T172900Z",
+      "stage": "Q5_evidence",
+      "language": "ru",
+      "caption": "Actual Q5_evidence view in ru",
+      "query_conditions": {
+        "impact": "*",
+        "cve": "CVE-2022-41082"
+      },
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "queries/Q5_evidence.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-21-464Z_ru_graph.png",
+      "captured_at_utc": "2026-11-28T17:46:21.464Z",
+      "run_id": "20261128T172900Z",
+      "stage": "graph",
+      "language": "ru",
+      "caption": "Actual graph view in ru",
+      "query_conditions": "CVE-2022-41082",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "graph/graph.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-22-566Z_ru_evaluation.png",
+      "captured_at_utc": "2026-11-28T17:46:22.566Z",
+      "run_id": "20261128T172900Z",
+      "stage": "evaluation",
+      "language": "ru",
+      "caption": "Actual evaluation view in ru",
+      "query_conditions": "human reference Pending",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    },
+    {
+      "file": "screenshots/2026-11-28T17-46-28-132Z_ru_laptop.png",
+      "captured_at_utc": "2026-11-28T17:46:28.132Z",
+      "run_id": "20261128T172900Z",
+      "stage": "laptop",
+      "language": "ru",
+      "caption": "Actual laptop view in ru",
+      "query_conditions": "1366x768",
+      "observation": "Browser interaction completed without application exception",
+      "limitation": "Static capture; graph motion checks are separately recorded",
+      "result_files": [
+        "extraction/context.json"
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,50 @@
+﻿figure,file,caption,limitation
+1,screenshots/2026-11-28T17-34-42-313Z_input_en.png,Input checks,Static screenshot records the visible page only
+2,screenshots/2026-11-28T17-34-46-577Z_protocol_en.png,Extraction protocol,Static screenshot records the visible page only
+3,screenshots/2026-11-28T17-36-59-306Z_reference_en.png,Human reference sample,Static screenshot records the visible page only
+4,screenshots/2026-11-28T17-37-24-406Z_baseline_en.png,Baseline,Static screenshot records the visible page only
+5,screenshots/2026-11-28T17-37-28-631Z_context_en.png,Context method,Static screenshot records the visible page only
+6,screenshots/2026-11-28T17-39-05-940Z_graph_en.png,Extended graph,Use later graph screenshots to illustrate the rendered network
+7,screenshots/2026-11-28T17-39-10-275Z_queries_en.png,Q1–Q5 queries,Static screenshot records the visible page only
+8,screenshots/2026-11-28T17-39-15-479Z_evaluation_en.png,Evaluation and errors,Static screenshot records the visible page only
+9,screenshots/2026-11-28T17-43-34-987Z_en_context.png,Actual context view in en,Static capture; graph motion checks are separately recorded
+10,screenshots/2026-11-28T17-43-40-324Z_en_Q4.png,Actual Q4 view in en,Static capture; graph motion checks are separately recorded
+11,screenshots/2026-11-28T17-43-41-514Z_en_Q5.png,Actual Q5 view in en,Static capture; graph motion checks are separately recorded
+12,screenshots/2026-11-28T17-43-47-644Z_en_graph_dragging.png,Actual graph_dragging view in en,Static capture; graph motion checks are separately recorded
+13,screenshots/2026-11-28T17-43-48-037Z_en_graph.png,Actual graph view in en,Static capture; graph motion checks are separately recorded
+14,screenshots/2026-11-28T17-43-49-162Z_en_evaluation.png,Actual evaluation view in en,Static capture; graph motion checks are separately recorded
+15,screenshots/2026-11-28T17-43-52-116Z_zh_context.png,Actual context view in zh,Static capture; graph motion checks are separately recorded
+16,screenshots/2026-11-28T17-43-57-437Z_zh_Q4.png,Actual Q4 view in zh,Static capture; graph motion checks are separately recorded
+17,screenshots/2026-11-28T17-43-58-612Z_zh_Q5.png,Actual Q5 view in zh,Static capture; graph motion checks are separately recorded
+18,screenshots/2026-11-28T17-44-02-518Z_zh_graph.png,Actual graph view in zh,Static capture; graph motion checks are separately recorded
+19,screenshots/2026-11-28T17-44-03-643Z_zh_evaluation.png,Actual evaluation view in zh,Static capture; graph motion checks are separately recorded
+20,screenshots/2026-11-28T17-44-06-547Z_ru_context.png,Actual context view in ru,Static capture; graph motion checks are separately recorded
+21,screenshots/2026-11-28T17-44-11-866Z_ru_Q4.png,Actual Q4 view in ru,Static capture; graph motion checks are separately recorded
+22,screenshots/2026-11-28T17-44-13-022Z_ru_Q5.png,Actual Q5 view in ru,Static capture; graph motion checks are separately recorded
+23,screenshots/2026-11-28T17-44-16-975Z_ru_graph.png,Actual graph view in ru,Static capture; graph motion checks are separately recorded
+24,screenshots/2026-11-28T17-44-18-107Z_ru_evaluation.png,Actual evaluation view in ru,Static capture; graph motion checks are separately recorded
+25,screenshots/2026-11-28T17-44-23-784Z_ru_laptop.png,Actual laptop view in ru,Static capture; graph motion checks are separately recorded
+26,screenshots/2026-11-28T17-45-40-352Z_en_context.png,Actual context view in en,Static capture; graph motion checks are separately recorded
+27,screenshots/2026-11-28T17-45-45-668Z_en_Q4.png,Actual Q4 view in en,Static capture; graph motion checks are separately recorded
+28,screenshots/2026-11-28T17-45-45-790Z_en_Q4_evidence.png,Actual Q4_evidence view in en,Static capture; graph motion checks are separately recorded
+29,screenshots/2026-11-28T17-45-46-949Z_en_Q5.png,Actual Q5 view in en,Static capture; graph motion checks are separately recorded
+30,screenshots/2026-11-28T17-45-47-056Z_en_Q5_evidence.png,Actual Q5_evidence view in en,Static capture; graph motion checks are separately recorded
+31,screenshots/2026-11-28T17-45-52-533Z_en_graph_dragging.png,Actual graph_dragging view in en,Static capture; graph motion checks are separately recorded
+32,screenshots/2026-11-28T17-45-52-909Z_en_graph.png,Actual graph view in en,Static capture; graph motion checks are separately recorded
+33,screenshots/2026-11-28T17-45-54-064Z_en_evaluation.png,Actual evaluation view in en,Static capture; graph motion checks are separately recorded
+34,screenshots/2026-11-28T17-45-56-958Z_zh_context.png,Actual context view in zh,Static capture; graph motion checks are separately recorded
+35,screenshots/2026-11-28T17-46-02-235Z_zh_Q4.png,Actual Q4 view in zh,Static capture; graph motion checks are separately recorded
+36,screenshots/2026-11-28T17-46-02-371Z_zh_Q4_evidence.png,Actual Q4_evidence view in zh,Static capture; graph motion checks are separately recorded
+37,screenshots/2026-11-28T17-46-03-517Z_zh_Q5.png,Actual Q5 view in zh,Static capture; graph motion checks are separately recorded
+38,screenshots/2026-11-28T17-46-03-631Z_zh_Q5_evidence.png,Actual Q5_evidence view in zh,Static capture; graph motion checks are separately recorded
+39,screenshots/2026-11-28T17-46-07-307Z_zh_graph.png,Actual graph view in zh,Static capture; graph motion checks are separately recorded
+40,screenshots/2026-11-28T17-46-08-452Z_zh_evaluation.png,Actual evaluation view in zh,Static capture; graph motion checks are separately recorded
+41,screenshots/2026-11-28T17-46-11-335Z_ru_context.png,Actual context view in ru,Static capture; graph motion checks are separately recorded
+42,screenshots/2026-11-28T17-46-16-618Z_ru_Q4.png,Actual Q4 view in ru,Static capture; graph motion checks are separately recorded
+43,screenshots/2026-11-28T17-46-16-735Z_ru_Q4_evidence.png,Actual Q4_evidence view in ru,Static capture; graph motion checks are separately recorded
+44,screenshots/2026-11-28T17-46-17-912Z_ru_Q5.png,Actual Q5 view in ru,Static capture; graph motion checks are separately recorded
+45,screenshots/2026-11-28T17-46-18-013Z_ru_Q5_evidence.png,Actual Q5_evidence view in ru,Static capture; graph motion checks are separately recorded
+46,screenshots/2026-11-28T17-46-21-464Z_ru_graph.png,Actual graph view in ru,Static capture; graph motion checks are separately recorded
+47,screenshots/2026-11-28T17-46-22-566Z_ru_evaluation.png,Actual evaluation view in ru,Static capture; graph motion checks are separately recorded
+48,screenshots/2026-11-28T17-46-28-132Z_ru_laptop.png,Actual laptop view in ru,Static capture; graph motion checks are separately recorded
+49,screenshots/2026-11-28T17-49-55-401Z_tests_en.png,Automated tests,Static screenshot records the visible page only

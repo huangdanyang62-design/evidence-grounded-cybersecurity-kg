@@ -1,0 +1,18 @@
+{
+  "edges": 5550,
+  "entity_counts": {
+    "Impact": 9,
+    "Product": 741,
+    "Vendor": 295,
+    "Vulnerability": 1781,
+    "Weakness": 202
+  },
+  "nodes": 3028,
+  "relationship_counts": {
+    "AFFECTED_BY": 1781,
+    "HAS_CWE": 1738,
+    "LISTS": 741,
+    "REPORTS_IMPACT": 1290
+  },
+  "text_evidence_count": 1403
+}

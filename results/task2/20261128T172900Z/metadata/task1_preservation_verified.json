@@ -1,0 +1,20 @@
+{
+  "files": {
+    "data/raw/README.md": true,
+    "data/raw/known_exploited_vulnerabilities.csv": true,
+    "data/raw/known_exploited_vulnerabilities.json": true,
+    "data/raw/known_exploited_vulnerabilities_schema.json": true,
+    "data/raw/snapshot_manifest.json": true,
+    "docs/manual_source_check_Huang_Danyang_CONFIRMED.csv": true,
+    "src/app.py": true,
+    "src/graph_ui.py": true,
+    "src/i18n.py": true,
+    "src/kevkg.py": true,
+    "src/render_figure.py": true,
+    "src/visualize_html.py": true,
+    "tests/test_kevkg.py": true,
+    "tests/test_ui.py": true
+  },
+  "files_checked": 14,
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "human_reference": "Pending",
+  "instructions": "task2/docs/ANNOTATION_GUIDE_CN.md",
+  "metrics": null,
+  "required_files": [
+    "evaluation/reference_completed.json",
+    "evaluation/approval.json"
+  ],
+  "status": "Pending",
+  "teacher_approval": "Pending"
+}

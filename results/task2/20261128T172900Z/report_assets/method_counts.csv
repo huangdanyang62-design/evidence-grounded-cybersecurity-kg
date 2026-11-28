@@ -1,0 +1,3 @@
+﻿accepted,accepted_by_type,candidate_mentions,elapsed_seconds,input_issues,input_records,method,records_without_candidate,rejected,unresolved,version
+1436,"{""AUTHENTICATION_BYPASS"":83,""CODE_EXECUTION"":344,""COMMAND_EXECUTION"":199,""DENIAL_OF_SERVICE"":166,""FILE_WRITE"":20,""INFORMATION_DISCLOSURE"":59,""PRIVILEGE_ESCALATION"":198,""RCE"":348,""SPOOFING"":19}",1436,0.7600837999998475,[],1781,baseline,603,0,0,dictionary-v1
+1403,"{""AUTHENTICATION_BYPASS"":81,""CODE_EXECUTION"":341,""COMMAND_EXECUTION"":197,""DENIAL_OF_SERVICE"":164,""FILE_WRITE"":17,""INFORMATION_DISCLOSURE"":58,""PRIVILEGE_ESCALATION"":194,""RCE"":332,""SPOOFING"":19}",1436,0.8217853000023752,[],1781,context,603,6,27,dictionary-context-v1

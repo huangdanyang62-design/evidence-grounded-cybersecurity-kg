@@ -1,0 +1,50 @@
+{
+  "schema_version": "impact-v1",
+  "types": {
+    "RCE": {
+      "name": "Remote code execution",
+      "pattern": "\\bremote(?:ly)?[ -](?:(?:arbitrary|unauthenticated|authenticated)[ -])*code[ -]execution\\b|\\bRCE\\b",
+      "definition": "Explicit remote code execution or RCE, with remote stated in the impact phrase."
+    },
+    "CODE_EXECUTION": {
+      "name": "Code execution",
+      "pattern": "\\b(?:arbitrary[ -])?code[ -]execution\\b|\\bexecute\\s+(?:arbitrary\\s+)?code\\b",
+      "definition": "Code execution with no explicit remote scope in the matched phrase."
+    },
+    "COMMAND_EXECUTION": {
+      "name": "Command execution",
+      "pattern": "\\b(?:OS[ -]|operating[ -]system[ -]|arbitrary[ -])?command[ -](?:execution|injection)\\b|\\bexecut(?:e|ing)\\s+(?:arbitrary\\s+)?(?:OS\\s+|operating system\\s+)?commands?\\b",
+      "definition": "Explicit command execution or command injection. Injection is retained as the source expression and does not establish remote code execution."
+    },
+    "INFORMATION_DISCLOSURE": {
+      "name": "Information disclosure",
+      "pattern": "\\b(?:information|data|memory|credential|credentials)[ -](?:disclosure|leak(?:age)?)\\b|\\b(?:read|access|obtain|disclose|expose)\\s+(?:sensitive|confidential|private)\\s+(?:configuration\\s+)?(?:information|data|files?|credentials?)\\b",
+      "definition": "Explicit disclosure or access to sensitive information."
+    },
+    "SPOOFING": {
+      "name": "Spoofing",
+      "pattern": "\\bspoof(?:ing)?\\b",
+      "definition": "Explicit spoofing expression."
+    },
+    "AUTHENTICATION_BYPASS": {
+      "name": "Authentication bypass",
+      "pattern": "\\bauthentication[ -]bypass\\b|\\bbypass(?:ing)?\\s+authentication\\b",
+      "definition": "Explicit bypass of authentication. Distinct from unauthenticated access."
+    },
+    "PRIVILEGE_ESCALATION": {
+      "name": "Privilege escalation",
+      "pattern": "\\b(?:privilege[ -]escalation|elevation[ -]of[ -]privilege|escalat(?:e|ing)\\s+privileges)\\b",
+      "definition": "Explicit elevation of privilege."
+    },
+    "DENIAL_OF_SERVICE": {
+      "name": "Denial of service",
+      "pattern": "\\bdenial[ -]of[ -]service\\b|\\bDoS\\b",
+      "definition": "Explicit denial of service."
+    },
+    "FILE_WRITE": {
+      "name": "Arbitrary file write or upload",
+      "pattern": "\\b(?:arbitrary|unrestricted)[ -]file[ -](?:write|upload)\\b|\\bupload\\s+arbitrary\\s+files?\\b",
+      "definition": "Explicit arbitrary file write or upload. Does not imply code execution."
+    }
+  }
+}

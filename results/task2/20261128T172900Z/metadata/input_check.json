@@ -1,0 +1,12 @@
+{
+  "catalog_version": "2026.11.13",
+  "csv_json_field_equality": true,
+  "records": 1781,
+  "sha256_matches": {
+    "known_exploited_vulnerabilities.csv": true,
+    "known_exploited_vulnerabilities.json": true,
+    "known_exploited_vulnerabilities_schema.json": true
+  },
+  "snapshot_sha256": "4028ec035856331a717d3305e87e45be37d400fc500da34a5464f05fc2773764",
+  "unique_cves": true
+}
