@@ -2,7 +2,7 @@
 
 Author Huang Danyang. Run 20261128T172900Z.
 
-Overall status — Pending human reference, teacher approval, final measured evaluation and submission.
+Overall status — Pending human reference, teacher approval, final measured evaluation and individual defense.
 
 | Requirement | Status | Evidence |
 |---|---|---|
@@ -18,7 +18,8 @@ Overall status — Pending human reference, teacher approval, final measured eva
 | Automated regression | Pass | tests/pytest.xml; 60 tests, 0 failures |
 | Trilingual real browser checks | Pass | tests/browser_checks.json; 28 recorded checks |
 | Experiment screenshots and report assets | Pass | screenshot_index.csv; report_assets/ |
-| Public GitHub submission and individual defense | Pending | Author approval, publication and defense required |
+| Public GitHub publication | Pass | https://github.com/huangdanyang62-design/evidence-grounded-cybersecurity-kg |
+| Individual defense | Pending | Author defense required |
 
 Graph results — 3028 nodes, 5550 relations. All new Impact assertions are machine-extracted.
 

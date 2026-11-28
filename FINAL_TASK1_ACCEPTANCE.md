@@ -1,6 +1,6 @@
 # Final Task 1 acceptance
 
-Overall status: Pending public submission and defense. The technical build and regression checks passed.
+Overall status: Public GitHub publication completed; individual defense Pending. The technical build and regression checks passed.
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -15,7 +15,8 @@ Overall status: Pending public submission and defense. The technical build and r
 | Report consistency | Pass | report_audit.json, frozen manifest and test log |
 | Native LaTeX build | Pass | Tectonic 0.17.0 exited 0; latex_final.log; 8 PDF pages and six embedded screenshots |
 | GitHub package and credential screening | Pass | Task1_GitHub_Ready.zip, SUBMISSION_MANIFEST.json and package_audit.txt |
-| Public GitHub submission and individual defense | Pending | docs/GITHUB_SUBMISSION.md and docs/Defense_QA_CN_EN.md |
+| Public GitHub publication | Pass | https://github.com/huangdanyang62-design/evidence-grounded-cybersecurity-kg |
+| Individual defense | Pending | docs/Defense_QA_CN_EN.md |
 
 No graph, source, or query consistency check failed. Native compilation completed with nonfatal typography and Fontconfig warnings.
 

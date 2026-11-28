@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/huangdanyang62-design/evidence-grounded-cybersecurity-kg",
+  "publication_date": "2026-11-28",
+  "recorded_at_utc": "2026-11-28T19:34:00.434654+00:00",
+  "task1_tag": "task1-v1",
+  "task1_commit": "f0c02c7e69afbcb326f878a234beb98f6696e173",
+  "task2_tag": "task2-development-v1",
+  "task2_commit": "036085603ce43c394fcc3dadb579c3f863889d1a",
+  "push": "main and both tags accepted by GitHub",
+  "prepared_copy_tests": "60 passed in 30.48s",
+  "remaining": [
+    "Task 2 human reference annotation",
+    "Teacher sample approval",
+    "Final entity and relation P/R/F1 and error analysis",
+    "Additional Proposal-specific Task 1 human check of CVE-2022-41082",
+    "Individual defense"
+  ]
+}
